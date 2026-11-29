@@ -57,7 +57,15 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
-### 🔄 近期版本更新摘要（`v0.1.0` → `v3.6.2`）
+### 🔄 近期版本更新摘要（`v0.1.0` → `v3.6.6`）
+
+- **`v3.6.6`**：**修復語音攔截喚起 Gemini 後只能觸發一次**：改用不衝突的喚起旗標 `35`（失敗依序退回 `33`、`7`），保留螢幕截圖與語音回覆，不再卡住系統語音喚醒偵測。
+
+- **`v3.6.5`**：**修復語音攔截後媒體音量卡在靜音與 Gemini 無法畫圈**：攔截前記錄媒體音量，必要時自動解除靜音並還原；調整喚起旗標讓 Gemini 可同時畫圈搜尋與接收語音。
+
+- **`v3.6.4`**：**修復重開機後首次雙擊電源鍵無法喚醒相機**：預先解析安全相機 Intent、修正啟動成功判定，並加入 450ms 前景驗證與雙向備援。
+
+- **`v3.6.3`**：**修復雙擊電源鍵喚醒相機重開機後偶發失效**：`getevent` 監聽與 Shizuku 綁定加入自動重連／重試，開機與服務就緒時自動恢復。
 
 - **`v3.6.2`**：**支援 Android 16 原生 Live Updates（Vivo OriginOS 6+ 台／陸版原子島即時更新上島）**：
   - 宣告 `android.permission.POST_PROMOTED_NOTIFICATIONS` 權限，並新增 `LiveUpdateNotificationHelper`（於 Android 16+ 使用 `Notification.Builder` 搭配 `setOngoing(true)`、`setRequestPromotedOngoing(true)` 與 `setShortCriticalText` 短膠囊文字，嚴格遵守無 `RemoteViews`、無 `setColorized(true)` 與非 `IMPORTANCE_MIN` 規範）。
@@ -222,7 +230,27 @@
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
 
-### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.5.6`)
+### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.6.6`)
+
+- **`v3.6.6`**: **Fixed voice intercept waking Gemini only once**: switched to non-conflicting show flags `35` (falls back to `33`, then `7`), keeping screenshot capability and spoken replies without blocking later voice wake-ups.
+
+- **`v3.6.5`**: **Fixed media volume stuck on mute after voice intercept, and Circle to Search not working**: the previous media volume is recorded and restored, and show flags were adjusted so Gemini accepts both circling and voice.
+
+- **`v3.6.4`**: **Fixed the first double-press of Power after reboot not opening the camera**: pre-resolves the secure camera intent, checks launch output correctly, and adds a 450 ms foreground check with two-way fallback.
+
+- **`v3.6.3`**: **Fixed double-press Power camera occasionally failing after reboot**: automatic reconnect for the `getevent` monitor and retry for Shizuku binding.
+
+- **`v3.6.2`**: **Added Android 16 native Live Updates support** (Vivo OriginOS 6+ Atomic Island) for the app's ongoing notifications.
+
+- **`v3.6.1`**: **Fixed Gemini replying with text only after voice intercept**: uses the voice invocation type and auto-taps "Listen" if no audio starts.
+
+- **`v3.6.0`**: **Improved Gemini voice response reliability**: longer microphone release delay, window-focus triggering and a Shizuku launch fallback.
+
+- **`v3.5.9`**: **Fixed the "Shizuku not detected" notification not dismissing** once Shizuku is running.
+
+- **`v3.5.8`**: **Added Shizuku diagnostic log capture and Gmail sharing** on Tab 4.
+
+- **`v3.5.7`**: **Fixed "Open Gemini Live directly"**: opens the Gemini overlay, then taps Live through the accessibility service.
 
 - **`v3.5.6`**: **Integrated Vivo Mini-Screen "Not Supported" One-Tap Fix & Auto-Reset Guard in Tab 6**: Added real-time diagnostics (`scroll_shot_running_state` and `ScrollshotAccessibilityService` Global Annotate conflict detection), a one-tap fix button (auto-grants `WRITE_SECURE_SETTINGS` via Shizuku, resets the stuck scroll-shot flag to `0`, and disables only the conflicting Global Annotate service), plus a `ContentObserver` auto-guard switch that resets `scroll_shot_running_state` if stuck at `1` for >5 seconds (4-language User Guide updated).
 
