@@ -57,7 +57,9 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
-### 🔄 近期版本更新摘要（`v0.1.0` → `v3.6.8`）
+### 🔄 近期版本更新摘要（`v0.1.0` → `v3.6.9`）
+
+- **`v3.6.9`**：**修正開機 Shizuku 提示通知未自動消失**：App 內（含設定頁）偵測到 Shizuku 就緒時立即移除通知；Shizuku 較晚啟動也會自動補偵測，並避免通知在偵測服務結束後又被貼回。
 
 - **`v3.6.8`**：**語音攔截後自動回復媒體音量**：攔截時記住原本的媒體音量，語音助理使用完畢後自動設回該數值，解決媒體被靜音或音量被改掉的問題。
 
@@ -234,7 +236,9 @@
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
 
-### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.6.8`)
+### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.6.9`)
+
+- **`v3.6.9`**: **Fixed the boot-time Shizuku reminder staying in the notification shade**: it is removed as soon as the app (including its settings dialog) detects a ready Shizuku, late-starting Shizuku is picked up automatically, and the reminder can no longer be re-posted after the watcher stops.
 
 - **`v3.6.8`**: **Media volume is restored after voice intercept**: your volume is recorded when intercepting and set back after the assistant closes, fixing media left muted or at a changed level.
 
