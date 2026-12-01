@@ -57,7 +57,9 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
-### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.0`）
+### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.1`）
+
+- **`v3.7.1`**：**修正無障礙暫停後不會自動開回來**：守護服務改在暫停無障礙「之前」啟動（原本會被系統拒絕背景啟動）；並修正還原後重開同一個 App 有時不會再次隱藏。建議 `v3.7.0` 使用者更新。
 
 - **`v3.7.0`**：**環境隱身暫停無障礙後的保底自動還原**：每 30 秒檢查一次，連續兩次沒有偵測到勾選的 App 就把原本的無障礙服務開回來；還原失敗會自動重試，期間重複隱藏不再覆蓋掉原本的備份清單。
 
@@ -238,7 +240,9 @@
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
 
-### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.0`)
+### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.1`)
+
+- **`v3.7.1`**: **Fixed accessibility services not coming back after stealth mode**: the guard service now starts before accessibility is paused (Android was refusing the background start afterwards), and re-opening a selected app right after a restore hides it again. Recommended for `v3.7.0` users.
 
 - **`v3.7.0`**: **Safety net for restoring accessibility after stealth mode**: checked every 30 seconds, and after two checks without a selected app in front your original accessibility services are turned back on; failed restores are retried, and hiding again no longer overwrites the saved list.
 
