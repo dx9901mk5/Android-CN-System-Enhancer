@@ -57,7 +57,9 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
-### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.4`）
+### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.5`）
+
+- **`v3.7.5`**：**語音攔截可連續喚醒**：改為收起原廠助理面板、保留其行程（原本強制結束會讓原廠喚醒引擎約 10 秒不偵測）；面板 1.5 秒內沒收起才退回強制結束。
 
 - **`v3.7.4`**：**修正關閉再開啟語音攔截後不會動**：開啟時若 Shizuku 服務已連線，喚醒監聽不會重新啟動；現在會重新啟動。
 
@@ -246,7 +248,9 @@
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
 
-### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.4`)
+### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.5`)
+
+- **`v3.7.5`**: **Voice intercept can be triggered back to back**: the stock assistant panel is now dismissed instead of force-stopping the assistant (which paused the stock wake engine for about 10 seconds); force-stop remains as a fallback if the panel is still there after 1.5 seconds.
 
 - **`v3.7.4`**: **Fixed voice intercept staying dead after toggling it off and on**: the wake listener was not restarted when Shizuku was already connected; it is now.
 
