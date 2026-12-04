@@ -57,7 +57,9 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
-### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.2`）
+### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.3`）
+
+- **`v3.7.3`**：**修正 vivo 助理 7.7 更新後語音攔截失效**：助理更新後改用自己的 WakeupService 承接喚醒，原本的偵測條件不再成立；現在同時認得新舊訊號。
 
 - **`v3.7.2`**：**修正語音攔截後 Gemini 提示音與回應無聲**：攔截後 12 秒內媒體仍被陸版助理靜音時，立刻解除並回到攔截前音量（原本要等 Gemini 結束才還原）。
 
@@ -242,7 +244,9 @@
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
 
-### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.2`)
+### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.3`)
+
+- **`v3.7.3`**: **Fixed voice intercept stopping after the vivo assistant 7.7 update**: the assistant now wakes through its own WakeupService, which the old detection did not recognise; both old and new signals are handled.
 
 - **`v3.7.2`**: **Fixed silent Gemini chime and replies after voice intercept**: if media is still muted within 12 seconds of an intercept it is unmuted right away and set back to the previous level (before, this only happened after Gemini finished).
 
