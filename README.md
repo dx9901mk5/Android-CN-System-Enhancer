@@ -43,7 +43,7 @@
    - **捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**（`v3.8.0` 起本 App 不再內建翻譯，APK 由約 21 MB 縮為約 4 MB）。Play 版已購買或試用中，即可使用下列輔助，不需另外付費。
    - **免詢問螢幕錄製**：透過 Shizuku 讓 Play 版啟動翻譯時不再每次跳出螢幕錄製授權。
    - **極速畫圈連動圓鈕**：使用 Tab 6 極速畫圈時浮出圓鈕並跟著畫圈搜尋操作列移動，短按即叫出 Play 版開始翻譯，長按可拖曳調整位置。
-   - **取得 Play 版（目前為封閉測試）**：① 加入測試群組 https://groups.google.com/g/clearscroll-translate-testers ② 加入測試計畫 https://play.google.com/apps/testing/com.clearscroll.translate ③ 到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.clearscroll.translate
+   - **取得 Play 版（目前為封閉測試，預計 2026-12-07 申請正式上架；上架前請依下列三步驟申請試用）**：① 加入測試群組 https://groups.google.com/g/clearscroll-translate-testers ② 加入測試計畫 https://play.google.com/apps/testing/com.clearscroll.translate ③ 到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.clearscroll.translate
    - **先前購買含 Tab 5 方案（例如頂級 Premium）的用戶**：請由 App 內 Tab 5「與我聯絡」來信並附上購買 Email，確認後提供 Play 版兌換序號；Tab 1–4 權益不變。Tab 5 單獨購買方案已取消。
 
 6. **Tab 6 — 免費工具箱（永久免費・專為 Vivo / iQOO 陸版 ROM 設計）＋ 推薦友情連結**
@@ -242,7 +242,7 @@
    - **Scroll translation is now provided by the Google Play app ClearScroll Translate** (from `v3.8.0` this app no longer bundles a translator; the APK shrank from about 21 MB to about 4 MB). The helpers below work whenever the Play app is purchased or in its free trial, at no extra cost.
    - **Skip the screen capture prompt**: uses Shizuku so Android no longer asks for screen capture permission each time the Play app starts translating.
    - **Fast Circle handoff button**: a round button appears during Tab 6 Fast Circle and follows the Circle to Search bar; tap to start translating in the Play app, long-press and drag to move it.
-   - **Get the Play app (closed testing for now)**: (1) join the tester group https://groups.google.com/g/clearscroll-translate-testers (2) join the test https://play.google.com/apps/testing/com.clearscroll.translate (3) install from Google Play https://play.google.com/store/apps/details?id=com.clearscroll.translate
+   - **Get the Play app (closed testing for now; the production release will be requested on 2026-12-07 — until then follow these three steps to join the test)**: (1) join the tester group https://groups.google.com/g/clearscroll-translate-testers (2) join the test https://play.google.com/apps/testing/com.clearscroll.translate (3) install from Google Play https://play.google.com/store/apps/details?id=com.clearscroll.translate
    - **If your earlier plan included Tab 5 (for example Premium)**: use Contact me in Tab 5 and include your purchase email; you will receive a Play redeem code once confirmed. Tabs 1–4 entitlement is unchanged. The Tab 5 standalone plan has been removed.
 
 6. **Tab 6 — Free Tools (`Permanently Free・Tailored for Vivo / iQOO CN ROM`) & Recommended Links**
