@@ -39,11 +39,12 @@
    - **反偵測 ADB 與無障礙隱藏**：進入一般 App 時自動隱藏 `adb_enabled`、`adb_wifi_enabled` 與 `development_settings_enabled`（預設自動排除本身需使用 Shizuku 的 App）；亦可自訂勾選需同時隱藏「開發者模式與無障礙」的目標 App（如行動支付／銀行／會員 App），離開 App 或關閉螢幕時自動還原。
    - **自動消除 vivo 開發模式通知**：自動清除系統因切換開發者模式所彈出的風險提醒通知。
 
-5. **Tab 5 — 穿透式捲動翻譯（仿 Google 捲動翻譯）〔7 天試用全開／Tab 5 單獨購買／頂級 Premium〕**
-   - 🎬 **實機操作示範影片**：https://youtube.com/shorts/1QtWvg_pKqc
-   - **免 Root・Google 翻譯全球百餘語系自動偵測＋ML Kit 視覺雙引擎驅動（翻譯速度與台版原生 Google 捲動翻譯相等）**：不僅適用於陸版 CN ROM 手機，**亦支援「國際版／台版但系統無內建捲動翻譯功能」的所有 Android 手機使用**！可像 Google 翻譯一樣自動判斷全球所有可用語言（英、日、韓、歐語、泰、越、俄、阿、印、簡繁等），將譯文直接原位覆蓋於原文座標正上方，手指可直接觸控穿透上下滑動並於停頓後自動即時重翻；開啟後持續鎖定翻譯、點擊螢幕絕不取消，僅透過懸浮膠囊右側 `✕` 按鈕或 App 本體開關關閉。
-   - **獨立啟動器捷徑 App「仿G 捲動」**：提供一鍵產生名為 **「仿G 捲動」**（簡中：`仿G 滚动` / 英文：`G-Scroll`）的極小獨立啟動器 App，方便各家邊緣手勢 App、系統智慧側邊欄、自訂桌面啟動器於「啟動應用程式」清單中直接選取綁定；使用者可隨時單獨移除「仿G 捲動」（本體 App 自動偵測存在狀態），且移除本體 App 時亦會自動一併移除。
-   - **方案與既有購買者權益**：首次安裝享 **7 天全功能試用（Tab 1–6 全開）**；正式方案提供 **進階 Plus（NT\$120，2 模組）**、**專業 Pro（NT\$260，3 模組）**、**專業進階 Pro Plus（NT\$380，4 模組）**、**Tab 5 單獨購買（NT\$400）**、**頂級 Premium（NT\$760，Tab 1–5 全開）** 及 **加購 +1 分頁（NT\$150）**；**既有已購買原 Pro／頂級 Premium 的用戶透過平滑遷移自動保留完整功能，不受方案調整影響**。
+5. **Tab 5 — 穿透譯輔助（搭配 Google Play 版「穿透譯 ClearScroll」，免費）**
+   - **捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**（`v3.8.0` 起本 App 不再內建翻譯，APK 由約 21 MB 縮為約 4 MB）。Play 版已購買或試用中，即可使用下列輔助，不需另外付費。
+   - **免詢問螢幕錄製**：透過 Shizuku 讓 Play 版啟動翻譯時不再每次跳出螢幕錄製授權。
+   - **極速畫圈連動圓鈕**：使用 Tab 6 極速畫圈時浮出圓鈕並跟著畫圈搜尋操作列移動，短按即叫出 Play 版開始翻譯，長按可拖曳調整位置。
+   - **取得 Play 版（目前為封閉測試）**：① 加入測試群組 https://groups.google.com/g/clearscroll-translate-testers ② 加入測試計畫 https://play.google.com/apps/testing/com.clearscroll.translate ③ 到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.clearscroll.translate
+   - **先前購買含 Tab 5 方案（例如頂級 Premium）的用戶**：請由 App 內 Tab 5「與我聯絡」來信並附上購買 Email，確認後提供 Play 版兌換序號；Tab 1–4 權益不變。Tab 5 單獨購買方案已取消。
 
 6. **Tab 6 — 免費工具箱（永久免費・專為 Vivo / iQOO 陸版 ROM 設計）＋ 推薦友情連結**
    - **雙擊電源鍵啟動相機（Vivo 陸版修復）**：透過 Shizuku 監聽電源鍵雙擊，支援任何時候／僅鎖屏息屏／僅解鎖後觸發，提供息屏雙擊音量下鍵與直呼安全相機雙模式。
@@ -57,7 +58,9 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
-### 🔄 近期版本更新摘要（`v0.1.0` → `v3.7.5`）
+### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
+
+- **`v3.8.0`**：**Tab 5 改為「穿透譯輔助」，捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**：移除內建翻譯本體與 Tab 5 單獨購買方案；新增「免詢問螢幕錄製」（Shizuku）與極速畫圈連動 Play 版；Play 版已購買或試用中即可使用，無等待時間。先前購買含 Tab 5 方案者請由 Tab 5 與我聯絡換取 Play 版兌換序號。
 
 - **`v3.7.5`**：**語音攔截可連續喚醒**：改為收起原廠助理面板、保留其行程（原本強制結束會讓原廠喚醒引擎約 10 秒不偵測）；面板 1.5 秒內沒收起才退回強制結束。
 
@@ -235,11 +238,12 @@
    - **Anti-ADB & Accessibility Hiding**: Hides `adb_enabled`, `adb_wifi_enabled`, and `development_settings_enabled` for regular apps while excluding Shizuku-dependent apps by default. Supports a custom app list to hide both Developer Options/ADB and Accessibility Services, restoring them automatically on exit or screen off.
    - **Auto-Dismiss System Dev Warnings**: Automatically clears repetitive vivo/system "Developer Mode active" warning notifications.
 
-5. **Tab 5 — Pass-Through Scroll Translate (`Google-Style Live Translate`・7-Day Trial / Tab 5 Standalone / Premium)**
-   - 🎬 **Live Demo Video**: https://youtube.com/shorts/1QtWvg_pKqc
-   - **Root-Free・Global 130+ Language Auto-Detect + ML Kit Vision OCR Dual Engine (Matching Native Google Scroll Translate Speed)**: Works on **both CN ROM phones AND Global/International Android phones that lack built-in Scroll Translate**! Automatically detects all 130+ languages supported by Google Translate and overlays translated text directly over original screen coordinates with full touch pass-through. Stays continuously active without ever cancelling on screen taps—only the capsule's `✕` button or the App's Tab 5 switch turns it off.
-   - **Standalone Launcher Shortcut App (`G-Scroll` / `仿G 捲動`)**: Generates a tiny standalone launcher app so any edge-gesture app, system smart sidebar, or custom launcher can bind it under "Launch Application". Users can uninstall it individually anytime (detected dynamically by the main app), and uninstalling the main app automatically removes it together.
-   - **Licensing & Existing Buyers**: First install includes a **7-day full trial (Tabs 1–6 unlocked)**; plans include **Plus (NT\$120, 2 modules)**, **Pro (NT\$260, 3 modules)**, **Pro Plus (NT\$380, 4 modules)**, **Tab 5 Standalone (NT\$400)**, **Premium (NT\$760, Tabs 1–5 all unlocked)**, and **+1 Tab Add-on (NT\$150)**. **Existing legacy Pro and Premium buyers automatically retain full entitlement via seamless migration.**
+5. **Tab 5 — Translate Helper (works with the Google Play app ClearScroll Translate, free)**
+   - **Scroll translation is now provided by the Google Play app ClearScroll Translate** (from `v3.8.0` this app no longer bundles a translator; the APK shrank from about 21 MB to about 4 MB). The helpers below work whenever the Play app is purchased or in its free trial, at no extra cost.
+   - **Skip the screen capture prompt**: uses Shizuku so Android no longer asks for screen capture permission each time the Play app starts translating.
+   - **Fast Circle handoff button**: a round button appears during Tab 6 Fast Circle and follows the Circle to Search bar; tap to start translating in the Play app, long-press and drag to move it.
+   - **Get the Play app (closed testing for now)**: (1) join the tester group https://groups.google.com/g/clearscroll-translate-testers (2) join the test https://play.google.com/apps/testing/com.clearscroll.translate (3) install from Google Play https://play.google.com/store/apps/details?id=com.clearscroll.translate
+   - **If your earlier plan included Tab 5 (for example Premium)**: use Contact me in Tab 5 and include your purchase email; you will receive a Play redeem code once confirmed. Tabs 1–4 entitlement is unchanged. The Tab 5 standalone plan has been removed.
 
 6. **Tab 6 — Free Tools (`Permanently Free・Tailored for Vivo / iQOO CN ROM`) & Recommended Links**
    - **Double-Tap Power Key Camera (Vivo CN ROM Fix)**, **Vivo / iQOO CN Navigation Voice Fix (Google TTS)**, **Shizuku Silent APK Installer**, **Developer / USB Notification Diagnostics & Gmail Export**, **CN ROM Google Maps Timeline Unlock (640 dp Workaround)**, **Vivo Mini-Screen Mode Accessibility Guard**, and **Auto-Dismiss Android System Warning Notifications**.
@@ -248,7 +252,9 @@
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
 
-### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.7.5`)
+### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
+
+- **`v3.8.0`**: **Tab 5 is now a Translate Helper; scroll translation moved to the Google Play app ClearScroll Translate**: removed the built-in translator and the Tab 5 standalone plan; added Skip the screen capture prompt (Shizuku) and Fast Circle handoff to the Play app, available whenever the Play app is purchased or in trial, with no waiting period. If your earlier plan included Tab 5, contact me from Tab 5 for a Play redeem code.
 
 - **`v3.7.5`**: **Voice intercept can be triggered back to back**: the stock assistant panel is now dismissed instead of force-stopping the assistant (which paused the stock wake engine for about 10 seconds); force-stop remains as a fallback if the panel is still there after 1.5 seconds.
 
