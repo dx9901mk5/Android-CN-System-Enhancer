@@ -60,6 +60,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.8.2`**：**來電音樂 Play 版連動取消 12 小時等待**：手機已安裝並購買 Google Play 版《CallMusicGuard 來電暫停音樂》時，本 App 偵測到即給予「進階 Plus」資格（2 模組＋來電音樂無上限），不必再等 12 小時；退款後自動取消。Play 版的來電偵測若仍開著，App 會建議關閉它的服務開關、改用本 App 的 Tab 1（Play 版請保留勿移除）。
 - **`v3.8.1`**：**方案調整（與 Gumroad 同步）**：原「專業進階 Pro Plus（4 模組，NT\$380）」改名為「頂級 Premium（4 模組）」，價格與內容不變；「Tab 5 單獨購買（NT\$400）」與舊版「頂級 Premium（NT\$760）」停售。目前方案為 Plus NT\$120／Pro NT\$260／Premium NT\$380／加購 +1 分頁 NT\$150，Tab 5 穿透譯輔助所有方案（含免費版）皆可用。先前購買 NT\$760 舊版 Premium 者授權不變，並可由 Tab 5「與我聯絡」來信換取 Play 版《穿透譯 ClearScroll》兌換序號。
 - **`v3.8.0`**：**Tab 5 改為「穿透譯輔助」，捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**：移除內建翻譯本體與 Tab 5 單獨購買方案；新增「免詢問螢幕錄製」（Shizuku）與極速畫圈連動 Play 版；Play 版已購買或試用中即可使用，無等待時間。先前購買含 Tab 5 方案者請由 Tab 5 與我聯絡換取 Play 版兌換序號。
 
@@ -255,6 +256,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.8.2`**: **No more 12-hour wait for the CallMusicGuard Play link**: when the Google Play app CallMusicGuard is installed and purchased, this app grants Plus (2 modules + unlimited call/music app selection) as soon as it is detected; a refund revokes it. If the Play app is still detecting calls, this app suggests turning off its service switch and using Tab 1 here (keep the Play app installed).
 - **`v3.8.1`**: **Plan update (in sync with Gumroad)**: the former Pro Plus (4 modules, NT\$380) is renamed Premium (4 Modules) with the same price and content; Tab 5 Standalone (NT\$400) and the former Premium (NT\$760) are no longer sold. Current plans: Plus NT\$120 / Pro NT\$260 / Premium NT\$380 / +1 Tab Add-on NT\$150; the Tab 5 Translate Helper is available on every plan including Free. Buyers of the former NT\$760 Premium keep their license and can use Contact me in Tab 5 to get a Play redeem code for ClearScroll Translate.
 - **`v3.8.0`**: **Tab 5 is now a Translate Helper; scroll translation moved to the Google Play app ClearScroll Translate**: removed the built-in translator and the Tab 5 standalone plan; added Skip the screen capture prompt (Shizuku) and Fast Circle handoff to the Play app, available whenever the Play app is purchased or in trial, with no waiting period. If your earlier plan included Tab 5, contact me from Tab 5 for a Play redeem code.
 
