@@ -23,9 +23,12 @@
 
 ### ✨ 六大核心功能分頁
 
-1. **Tab 1 — 來電音樂（CallMusicGuard）**
-   - 監聽 LINE、Telegram、Messenger 等通訊軟體來電通知，通話時自動暫停音樂，掛斷後自動恢復播放。
-   - 支援自訂搜尋與勾選「監測的通訊軟體」與「控制的音樂播放軟體」（含 App 圖示）。
+1. **Tab 1 — CallMusicGuard 輔助（搭配 Google Play 版「CallMusicGuard 來電暫停音樂」，免費）**
+   - **來電自動暫停音樂改由 Google Play 版《CallMusicGuard》負責**（`v3.9.0` 起本 App 不再自己偵測來電）。本頁用 Shizuku 補上 Play 版自己做不到的事，免費提供，與方案無關。
+   - **一鍵替 Play 版授權**：透過 Shizuku 替 Play 版開啟通知存取並加入省電白名單，避免在背景被系統停掉；頁面會顯示目前的授權狀態。
+   - **強制恢復播放**：通話結束後 Play 版叫不醒播放器時，可請本 App 透過 Shizuku 送出播放指令（需 Play 版支援此連動的版本，之後的 Play 版更新提供）。
+   - **取得 Play 版（目前為封閉測試，請依下列三步驟申請試用）**：① 加入測試群組 https://groups.google.com/g/callmusicguard-testers ② 加入測試計畫 https://play.google.com/apps/testing/com.dx9901mk5.callmusicguard ③ 到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
+   - **先前為了 Tab 1 來電音樂購買方案的用戶**：請由 App 內 Tab 1「寄信給我索取 Play 版序號」來信並附上購買 Email，確認後免費贈送 Play 版兌換序號。
 
 2. **Tab 2 — 相簿守護（PhotoSyncGuard）**
    - 開啟相機拍照或錄影期間，自動暫時限制 Google 相簿背景網路連線（支援 30–180 秒延遲恢復），避免相簿搶傳或傳送未算圖完成的照片。
@@ -60,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.9.0`**：**Tab 1 改為 Google Play 版《CallMusicGuard 來電暫停音樂》的輔助頁**：本 App 不再自己偵測來電與暫停音樂，改由 Play 版負責；Tab 1 提供 Shizuku 一鍵替 Play 版開通知存取與省電白名單、強制恢復播放輔助、取得 Play 版的三個連結，以及寄信索取 Play 版序號的按鈕（先前為了 Tab 1 購買方案的用戶免費贈送）。付費模組改為 Tab 2–4 三個：免費版三選一、Plus 任選 2 個、Pro 全開；Premium 的可用範圍與 Pro 相同。**更新後本 App 內建的來電暫停音樂會停止運作，請安裝 Play 版。**
 - **`v3.8.2`**：**來電音樂 Play 版連動取消 12 小時等待**：手機已安裝並購買 Google Play 版《CallMusicGuard 來電暫停音樂》時，本 App 偵測到即給予「進階 Plus」資格（2 模組＋來電音樂無上限），不必再等 12 小時；退款後自動取消。Play 版的來電偵測若仍開著，App 會建議關閉它的服務開關、改用本 App 的 Tab 1（Play 版請保留勿移除）。
 - **`v3.8.1`**：**方案調整（與 Gumroad 同步）**：原「專業進階 Pro Plus（4 模組，NT\$380）」改名為「頂級 Premium（4 模組）」，價格與內容不變；「Tab 5 單獨購買（NT\$400）」與舊版「頂級 Premium（NT\$760）」停售。目前方案為 Plus NT\$120／Pro NT\$260／Premium NT\$380／加購 +1 分頁 NT\$150，Tab 5 穿透譯輔助所有方案（含免費版）皆可用。先前購買 NT\$760 舊版 Premium 者授權不變，並可由 Tab 5「與我聯絡」來信換取 Play 版《穿透譯 ClearScroll》兌換序號。
 - **`v3.8.0`**：**Tab 5 改為「穿透譯輔助」，捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**：移除內建翻譯本體與 Tab 5 單獨購買方案；新增「免詢問螢幕錄製」（Shizuku）與極速畫圈連動 Play 版；Play 版已購買或試用中即可使用，無等待時間。先前購買含 Tab 5 方案者請由 Tab 5 與我聯絡換取 Play 版兌換序號。
@@ -225,9 +229,12 @@
 
 ### ✨ Six Feature Tabs
 
-1. **Tab 1 — Call Music Guard (`CallMusicGuard`)**
-   - Automatically pauses music during incoming VoIP calls (LINE, Telegram, Messenger, etc.) and resumes playback after the call ends.
-   - Searchable multi-select pickers with app icons for both monitored communication apps and target music players.
+1. **Tab 1 — CallMusicGuard Helper (works with the Google Play app CallMusicGuard, free)**
+   - **Pausing music during calls is now handled by the Google Play app CallMusicGuard** (from `v3.9.0` this app no longer detects calls itself). This page uses Shizuku to add what the Play app cannot do on its own. It is free and does not depend on your plan.
+   - **Grant permissions to the Play app**: uses Shizuku to turn on notification access for the Play app and add it to the battery optimization whitelist; the page shows the current state.
+   - **Force resume playback**: when the Play app cannot wake the music player after a call, it can ask this app to send a play command through Shizuku (needs a Play app version that supports the link, coming in a later Play update).
+   - **Get the Play app (closed testing for now)**: 1) join the tester group https://groups.google.com/g/callmusicguard-testers 2) join the test https://play.google.com/apps/testing/com.dx9901mk5.callmusicguard 3) install from Google Play https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
+   - **If you bought a plan here for Tab 1 call music**: use the email button on Tab 1 and include your purchase email; once confirmed you will receive a Play redeem code for free.
 
 2. **Tab 2 — Photo Sync Guard (`PhotoSyncGuard`)**
    - Temporarily suspends Google Photos network access while the camera is active (configurable 30–180s delay) so raw/unprocessed photos are not uploaded prematurely.
@@ -256,6 +263,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.9.0`**: **Tab 1 is now a helper page for the Google Play app CallMusicGuard**: this app no longer detects calls or pauses music itself; the Play app does. Tab 1 offers a Shizuku one-tap grant (notification access and battery whitelist for the Play app), a forced resume helper, the three links to get the Play app, and an email button to request a free Play redeem code if you bought a plan here for Tab 1. Paid modules are now Tabs 2–4: Free runs 1, Plus runs 2, Pro runs all 3; Premium now unlocks the same as Pro. **After updating, the built-in call music feature stops working; install the Play app.**
 - **`v3.8.2`**: **No more 12-hour wait for the CallMusicGuard Play link**: when the Google Play app CallMusicGuard is installed and purchased, this app grants Plus (2 modules + unlimited call/music app selection) as soon as it is detected; a refund revokes it. If the Play app is still detecting calls, this app suggests turning off its service switch and using Tab 1 here (keep the Play app installed).
 - **`v3.8.1`**: **Plan update (in sync with Gumroad)**: the former Pro Plus (4 modules, NT\$380) is renamed Premium (4 Modules) with the same price and content; Tab 5 Standalone (NT\$400) and the former Premium (NT\$760) are no longer sold. Current plans: Plus NT\$120 / Pro NT\$260 / Premium NT\$380 / +1 Tab Add-on NT\$150; the Tab 5 Translate Helper is available on every plan including Free. Buyers of the former NT\$760 Premium keep their license and can use Contact me in Tab 5 to get a Play redeem code for ClearScroll Translate.
 - **`v3.8.0`**: **Tab 5 is now a Translate Helper; scroll translation moved to the Google Play app ClearScroll Translate**: removed the built-in translator and the Tab 5 standalone plan; added Skip the screen capture prompt (Shizuku) and Fast Circle handoff to the Play app, available whenever the Play app is purchased or in trial, with no waiting period. If your earlier plan included Tab 5, contact me from Tab 5 for a Play redeem code.
