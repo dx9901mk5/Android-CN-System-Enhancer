@@ -63,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.9.6`**：修正極速畫圈的穿透譯連動圓鈕只有第一次會出現、第二次起不出現的問題。
 - **`v3.9.5`**：Tab 5「免詢問螢幕錄製」新增備援：部分手機（實測 vivo OriginOS 7／Android 17）不接受 Shizuku 的許可設定，改由本 App 的無障礙服務自動按下系統詢問畫面的「分享螢幕畫面」（詢問畫面會閃一下）。需開啟本 App 的無障礙服務；Tab 5「目前狀態」會顯示實際用的是哪一種。
 - **`v3.9.4`**：Tab 5「免詢問螢幕錄製」補強：每次從極速畫圈叫出 Play 版穿透譯之前，以及 Shizuku 連上時，都會再設定一次螢幕擷取許可（原本只在開啟本 App 主畫面時設定）。Tab 5 新增一行「目前狀態」，顯示系統上實際查到的結果。
 - **`v3.9.3`**：新增 **終極永久版 Ultimate（NT\$500）**：內容同頂級 Premium（Tab 2–4 全開），永久買斷且不限裝置數。請更新到本版後再輸入 Ultimate 授權碼，舊版仍會套用 10 台上限。
@@ -268,6 +269,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.9.6`**: Fixed the Fast Circle handoff button for ClearScroll Translate showing only the first time and not on later launches.
 - **`v3.9.5`**: Tab 5 "Skip the screen capture prompt" has a fallback: some phones (seen on vivo OriginOS 7 / Android 17) ignore the permission set through Shizuku, so the app's accessibility service now taps "Share screen" on the system prompt for you (the prompt flashes briefly). The accessibility service must be on; the state line in Tab 5 shows which method is in use.
 - **`v3.9.4`**: Tab 5 "Skip the screen capture prompt" is more reliable: the permission is set again right before Fast Circle hands off to ClearScroll Translate and whenever Shizuku connects (previously only when the main screen was opened). Tab 5 now shows the actual state read from the system.
 - **`v3.9.3`**: New **Ultimate plan (NT\$500)**: same as Premium (all of Tabs 2–4) with no device limit. Update to this version before entering an Ultimate license key; older versions still apply the 10-device limit.
