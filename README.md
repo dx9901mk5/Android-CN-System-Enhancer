@@ -63,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.9.4`**：Tab 5「免詢問螢幕錄製」補強：每次從極速畫圈叫出 Play 版穿透譯之前，以及 Shizuku 連上時，都會再設定一次螢幕擷取許可（原本只在開啟本 App 主畫面時設定）。Tab 5 新增一行「目前狀態」，顯示系統上實際查到的結果。
 - **`v3.9.3`**：新增 **終極永久版 Ultimate（NT\$500）**：內容同頂級 Premium（Tab 2–4 全開），永久買斷且不限裝置數。請更新到本版後再輸入 Ultimate 授權碼，舊版仍會套用 10 台上限。
 - **`v3.9.2`**：加購 +1 分頁由 NT\$150 調整為 **NT\$140**，與 Plus（NT\$120）升級到 Premium（NT\$260）的價差一致。
 - **`v3.9.1`**：**方案精簡（與 Gumroad 同步）**：NT\$380 的頂級 Premium（4 模組）停售，原「專業 Pro（NT\$260）」改名為「頂級 Premium」。目前方案為 Plus NT\$120（Tab 2–4 任選 2 個）／Premium NT\$260（Tab 2–4 全開）／加購 +1 分頁 NT\$150。已購買 Pro 或 Premium 者權益不變，App 內一律顯示為頂級 Premium。Tab 1 的強制恢復播放輔助需 Play 版《CallMusicGuard》1.6.15 以上。
@@ -266,6 +267,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.9.4`**: Tab 5 "Skip the screen capture prompt" is more reliable: the permission is set again right before Fast Circle hands off to ClearScroll Translate and whenever Shizuku connects (previously only when the main screen was opened). Tab 5 now shows the actual state read from the system.
 - **`v3.9.3`**: New **Ultimate plan (NT\$500)**: same as Premium (all of Tabs 2–4) with no device limit. Update to this version before entering an Ultimate license key; older versions still apply the 10-device limit.
 - **`v3.9.2`**: The +1 tab add-on is now **NT\$140** (was NT\$150), matching the difference between Plus (NT\$120) and Premium (NT\$260).
 - **`v3.9.1`**: **Plans simplified (synced with Gumroad)**: the NT\$380 Premium (4 modules) is no longer sold, and Pro (NT\$260) is renamed Premium. Plans are now Plus NT\$120 (2 of Tabs 2–4), Premium NT\$260 (all of Tabs 2–4) and the +1 tab add-on NT\$150. Existing Pro and Premium buyers keep the same access and now show as Premium. The Tab 1 forced resume helper needs Play app CallMusicGuard 1.6.15 or later.
