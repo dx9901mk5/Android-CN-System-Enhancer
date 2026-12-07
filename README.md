@@ -63,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.9.2`**：加購 +1 分頁由 NT\$150 調整為 **NT\$140**，與 Plus（NT\$120）升級到 Premium（NT\$260）的價差一致。
 - **`v3.9.1`**：**方案精簡（與 Gumroad 同步）**：NT\$380 的頂級 Premium（4 模組）停售，原「專業 Pro（NT\$260）」改名為「頂級 Premium」。目前方案為 Plus NT\$120（Tab 2–4 任選 2 個）／Premium NT\$260（Tab 2–4 全開）／加購 +1 分頁 NT\$150。已購買 Pro 或 Premium 者權益不變，App 內一律顯示為頂級 Premium。Tab 1 的強制恢復播放輔助需 Play 版《CallMusicGuard》1.6.15 以上。
 - **`v3.9.0`**：**Tab 1 改為 Google Play 版《CallMusicGuard 來電暫停音樂》的輔助頁**：本 App 不再自己偵測來電與暫停音樂，改由 Play 版負責；Tab 1 提供 Shizuku 一鍵替 Play 版開通知存取與省電白名單、強制恢復播放輔助、取得 Play 版的三個連結，以及寄信索取 Play 版序號的按鈕（先前為了 Tab 1 購買方案的用戶免費贈送）。付費模組改為 Tab 2–4 三個：免費版三選一、Plus 任選 2 個、Pro 全開；Premium 的可用範圍與 Pro 相同。**更新後本 App 內建的來電暫停音樂會停止運作，請安裝 Play 版。**
 - **`v3.8.2`**：**來電音樂 Play 版連動取消 12 小時等待**：手機已安裝並購買 Google Play 版《CallMusicGuard 來電暫停音樂》時，本 App 偵測到即給予「進階 Plus」資格（2 模組＋來電音樂無上限），不必再等 12 小時；退款後自動取消。Play 版的來電偵測若仍開著，App 會建議關閉它的服務開關、改用本 App 的 Tab 1（Play 版請保留勿移除）。
@@ -264,6 +265,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.9.2`**: The +1 tab add-on is now **NT\$140** (was NT\$150), matching the difference between Plus (NT\$120) and Premium (NT\$260).
 - **`v3.9.1`**: **Plans simplified (synced with Gumroad)**: the NT\$380 Premium (4 modules) is no longer sold, and Pro (NT\$260) is renamed Premium. Plans are now Plus NT\$120 (2 of Tabs 2–4), Premium NT\$260 (all of Tabs 2–4) and the +1 tab add-on NT\$150. Existing Pro and Premium buyers keep the same access and now show as Premium. The Tab 1 forced resume helper needs Play app CallMusicGuard 1.6.15 or later.
 - **`v3.9.0`**: **Tab 1 is now a helper page for the Google Play app CallMusicGuard**: this app no longer detects calls or pauses music itself; the Play app does. Tab 1 offers a Shizuku one-tap grant (notification access and battery whitelist for the Play app), a forced resume helper, the three links to get the Play app, and an email button to request a free Play redeem code if you bought a plan here for Tab 1. Paid modules are now Tabs 2–4: Free runs 1, Plus runs 2, Pro runs all 3; Premium now unlocks the same as Pro. **After updating, the built-in call music feature stops working; install the Play app.**
 - **`v3.8.2`**: **No more 12-hour wait for the CallMusicGuard Play link**: when the Google Play app CallMusicGuard is installed and purchased, this app grants Plus (2 modules + unlimited call/music app selection) as soon as it is detected; a refund revokes it. If the Play app is still detecting calls, this app suggests turning off its service switch and using Tab 1 here (keep the Play app installed).
