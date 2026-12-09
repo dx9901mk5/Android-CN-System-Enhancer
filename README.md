@@ -63,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.9.7`**：修正重開機後語音攔截等需要 Shizuku 的功能不會自動恢復、要手動開一次本 App 才生效的問題：開機後會主動向 Shizuku 取得連線，仍拿不到時在回到桌面的瞬間自動補救。
 - **`v3.9.6`**：修正極速畫圈的穿透譯連動圓鈕只有第一次會出現、第二次起不出現的問題。
 - **`v3.9.5`**：Tab 5「免詢問螢幕錄製」新增備援：部分手機（實測 vivo OriginOS 7／Android 17）不接受 Shizuku 的許可設定，改由本 App 的無障礙服務自動按下系統詢問畫面的「分享螢幕畫面」（詢問畫面會閃一下）。需開啟本 App 的無障礙服務；Tab 5「目前狀態」會顯示實際用的是哪一種。
 - **`v3.9.4`**：Tab 5「免詢問螢幕錄製」補強：每次從極速畫圈叫出 Play 版穿透譯之前，以及 Shizuku 連上時，都會再設定一次螢幕擷取許可（原本只在開啟本 App 主畫面時設定）。Tab 5 新增一行「目前狀態」，顯示系統上實際查到的結果。
@@ -269,6 +270,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.9.7`**: Fixed Shizuku-based features such as voice intercept not resuming after a reboot until the app was opened once: the app now asks Shizuku for its connection after boot and recovers automatically when you return to the home screen.
 - **`v3.9.6`**: Fixed the Fast Circle handoff button for ClearScroll Translate showing only the first time and not on later launches.
 - **`v3.9.5`**: Tab 5 "Skip the screen capture prompt" has a fallback: some phones (seen on vivo OriginOS 7 / Android 17) ignore the permission set through Shizuku, so the app's accessibility service now taps "Share screen" on the system prompt for you (the prompt flashes briefly). The accessibility service must be on; the state line in Tab 5 shows which method is in use.
 - **`v3.9.4`**: Tab 5 "Skip the screen capture prompt" is more reliable: the permission is set again right before Fast Circle hands off to ClearScroll Translate and whenever Shizuku connects (previously only when the main screen was opened). Tab 5 now shows the actual state read from the system.
