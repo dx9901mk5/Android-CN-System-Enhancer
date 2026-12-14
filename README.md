@@ -63,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.0`**：介面語言新增韓文、西班牙文、葡萄牙文（巴西）、德文、法文（連同原有的繁中、簡中、英、日共 9 種）；原本寫死在程式裡的文字全部改為可翻譯。
 - **`v3.9.8`**：無邊框顯示（Edge-to-Edge）補齊到所有畫面（含透明跳轉畫面），並清掉用不到的混淆規則。功能沒有變更。
 - **`v3.9.7`**：修正重開機後語音攔截等需要 Shizuku 的功能不會自動恢復、要手動開一次本 App 才生效的問題：開機後會主動向 Shizuku 取得連線，仍拿不到時在回到桌面的瞬間自動補救。
 - **`v3.9.6`**：修正極速畫圈的穿透譯連動圓鈕只有第一次會出現、第二次起不出現的問題。
@@ -271,6 +272,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.0`**: Added Korean, Spanish, Brazilian Portuguese, German and French (9 UI languages in total), and moved all hardcoded UI text into translatable resources.
 - **`v3.9.8`**: Edge-to-edge applied to every screen, including the transparent helper screens, and unused ProGuard rules removed. No feature changes.
 - **`v3.9.7`**: Fixed Shizuku-based features such as voice intercept not resuming after a reboot until the app was opened once: the app now asks Shizuku for its connection after boot and recovers automatically when you return to the home screen.
 - **`v3.9.6`**: Fixed the Fast Circle handoff button for ClearScroll Translate showing only the first time and not on later launches.
