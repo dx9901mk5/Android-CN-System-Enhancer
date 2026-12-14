@@ -61,6 +61,22 @@
      2. **MiCTS（觸發 Google 翻譯／畫圈搜尋）**：https://github.com/parallelcc/MiCTS — 推薦安裝 `MiCTS.apk`（觸發畫圈搜尋翻譯）與 `VISTrigger.apk`（手動觸發 Gemini 圈選語音呼喚介面）
      3. **Bada（陸版手機 CN ROM 可接入國際版快速分享渠道）**：https://github.com/kyujin-cho/Bada — 讓陸版 CN ROM 選擇接入國際版 Android 鄰近分享傳輸（快速分享 Quick Share），雖尚無法接通 AirDrop，但可讓國際版與陸版 Android 手機互找、互傳。
 
+### 💳 授權與方案（現行）
+
+- 首次安裝享 **7 天全功能試用**（Tab 1–6 全開）。試用期滿後，Tab 2–4 可永久免費三選一持續使用。
+- Tab 1、Tab 5 的輔助功能與 Tab 6「免費工具箱」，所有方案（含免費版）皆可使用。
+
+| 方案 | 價格 | 內容 |
+| :--- | :--- | :--- |
+| 免費版 Free | NT\$0 | Tab 2–4 三選一 |
+| 進階 Plus | NT\$120 | Tab 2–4 任選 2 個同時啟用（最多 10 台裝置） |
+| 頂級 Premium | NT\$260 | Tab 2–4 全部同時啟用（最多 10 台裝置） |
+| 終極永久版 Ultimate | NT\$500 | 內容同 Premium，永久買斷、不限裝置（需 `v3.9.3` 以上） |
+| 加購 +1 分頁 | NT\$140 | 在現有方案上多開 1 個分頁 |
+
+- 購買：https://dxdarkness.gumroad.com/l/waepag （實際價格以購買頁面為準）
+- 手機已安裝並購買 Google Play 版《CallMusicGuard 來電暫停音樂》者，自動視同進階 Plus。
+
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
 - **`v3.10.1`**：「環境隱身」勾選 App 的隱藏改為維持到關閉螢幕才恢復。切換 App 或回桌面不再恢復又重新套用（嚴格清單原本會因此重啟目標 App，銀行類 App 要求重新登入）。期間依賴無障礙的功能暫停。
@@ -270,6 +286,22 @@
      1. **Vivo CN ROM Dual-App Notification Fix** (by Reeky-ux / 飛雪連天 冷大): https://github.com/Reeky-ux/VIVO_Notification_Fix
      2. **MiCTS (Trigger Circle to Search / Translate)**: https://github.com/parallelcc/MiCTS — Recommended APKs: `MiCTS.apk` (triggers Circle to Search translation) & `VISTrigger.apk` (manually triggers the Gemini voice/circle overlay)
      3. **Bada (Global Quick Share Channel for CN ROMs)**: https://github.com/kyujin-cho/Bada — Connects CN ROM Android phones to global Android Nearby Share / Quick Share channels (does not connect to AirDrop yet, but enables mutual discovery and file transfer between Global and CN Android phones).
+
+### 💳 Licensing & Plans (current)
+
+- **7-day full trial** on first install (Tabs 1–6). After it ends, you can keep any one of Tabs 2–4 for free, permanently.
+- The Tab 1 and Tab 5 helpers and the Tab 6 Free Tools work on every plan, including Free.
+
+| Plan | Price | Includes |
+| :--- | :--- | :--- |
+| Free | NT\$0 | One of Tabs 2–4 |
+| Plus | NT\$120 | Any two of Tabs 2–4 (up to 10 devices) |
+| Premium | NT\$260 | All of Tabs 2–4 (up to 10 devices) |
+| Ultimate | NT\$500 | Same as Premium, one-time purchase, no device limit (needs `v3.9.3` or later) |
+| +1 Tab Add-on | NT\$140 | One more tab on top of your current plan |
+
+- Buy: https://dxdarkness.gumroad.com/l/waepag (the checkout page has the final price)
+- If the Google Play app CallMusicGuard is installed and purchased, this app grants Plus automatically.
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
