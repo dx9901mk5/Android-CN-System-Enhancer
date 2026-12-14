@@ -39,7 +39,7 @@
 
 4. **Tab 4 — 環境隱身（ADB 與無障礙反偵測）**
    - **開機 Shizuku 檢測與通知**：開機後每 30 秒自動檢查 Shizuku 授權狀態，未就緒時顯示提示通知，確認取得 Shizuku 授權後立即自動移除通知（可設為偵測到 Shizuku 後自動啟動隱身）。
-   - **反偵測 ADB 與無障礙隱藏**：進入一般 App 時自動隱藏 `adb_enabled`、`adb_wifi_enabled` 與 `development_settings_enabled`（預設自動排除本身需使用 Shizuku 的 App）；亦可自訂勾選需同時隱藏「開發者模式與無障礙」的目標 App（如行動支付／銀行／會員 App），離開 App 或關閉螢幕時自動還原。
+   - **反偵測 ADB 與無障礙隱藏**：進入一般 App 時自動隱藏 `adb_enabled`、`adb_wifi_enabled` 與 `development_settings_enabled`（預設自動排除本身需使用 Shizuku 的 App）；亦可自訂勾選需同時隱藏「開發者模式與無障礙」的目標 App（如行動支付／銀行／會員 App），切換 App 不會還原（避免銀行類 App 要求重登），關閉螢幕後自動還原。
    - **自動消除 vivo 開發模式通知**：自動清除系統因切換開發者模式所彈出的風險提醒通知。
 
 5. **Tab 5 — 穿透譯輔助（搭配 Google Play 版「穿透譯 ClearScroll」，免費）**
@@ -63,6 +63,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.1`**：「環境隱身」勾選 App 的隱藏改為維持到關閉螢幕才恢復。切換 App 或回桌面不再恢復又重新套用（嚴格清單原本會因此重啟目標 App，銀行類 App 要求重新登入）。期間依賴無障礙的功能暫停。
 - **`v3.10.0`**：介面語言新增韓文、西班牙文、葡萄牙文（巴西）、德文、法文（連同原有的繁中、簡中、英、日共 9 種）；原本寫死在程式裡的文字全部改為可翻譯。
 - **`v3.9.8`**：無邊框顯示（Edge-to-Edge）補齊到所有畫面（含透明跳轉畫面），並清掉用不到的混淆規則。功能沒有變更。
 - **`v3.9.7`**：修正重開機後語音攔截等需要 Shizuku 的功能不會自動恢復、要手動開一次本 App 才生效的問題：開機後會主動向 Shizuku 取得連線，仍拿不到時在回到桌面的瞬間自動補救。
@@ -272,6 +273,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.1`**: Stealth for checked apps now stays on until the screen turns off. Switching apps no longer restores and re-applies it (the strict list used to restart the target app, which signed banking apps out). Accessibility-based features pause meanwhile.
 - **`v3.10.0`**: Added Korean, Spanish, Brazilian Portuguese, German and French (9 UI languages in total), and moved all hardcoded UI text into translatable resources.
 - **`v3.9.8`**: Edge-to-edge applied to every screen, including the transparent helper screens, and unused ProGuard rules removed. No feature changes.
 - **`v3.9.7`**: Fixed Shizuku-based features such as voice intercept not resuming after a reboot until the app was opened once: the app now asks Shizuku for its connection after boot and recovers automatically when you return to the home screen.
