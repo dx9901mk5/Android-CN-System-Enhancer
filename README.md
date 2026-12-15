@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.2`**：「環境隱身」勾選 App 隱藏期間，若別的 App（自動化工具、桌面等）把自己的無障礙服務重新開啟，會再暫停一次，避免銀行類 App 看到。新增選用開關「隱藏後重啟該 App 時順便清除快取」（只清快取，不登出、不刪資料，預設關閉；需要 Shizuku）與「立即清除勾選 App 的快取」按鈕。紀錄文字不再誤寫「無線=0」（無線偵錯本來就刻意保留，避免 Shizuku 被中斷）。
 - **`v3.10.1`**：「環境隱身」勾選 App 的隱藏改為維持到關閉螢幕才恢復。切換 App 或回桌面不再恢復又重新套用（嚴格清單原本會因此重啟目標 App，銀行類 App 要求重新登入）。期間依賴無障礙的功能暫停。
 - **`v3.10.0`**：介面語言新增韓文、西班牙文、葡萄牙文（巴西）、德文、法文（連同原有的繁中、簡中、英、日共 9 種）；原本寫死在程式裡的文字全部改為可翻譯。
 - **`v3.9.8`**：無邊框顯示（Edge-to-Edge）補齊到所有畫面（含透明跳轉畫面），並清掉用不到的混淆規則。功能沒有變更。
@@ -305,6 +306,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.2`**: While stealth is held for a checked app, an accessibility service that another app (an automation tool, the launcher) turns back on is now paused again so banking apps cannot see it. Added an optional switch to clear the app's cache when it is relaunched (cache only: no sign-out, no data loss, off by default, needs Shizuku) and a button to clear the checked apps' caches right now. The log no longer claims "wireless=0" (wireless debugging is deliberately left on so Shizuku is not cut off).
 - **`v3.10.1`**: Stealth for checked apps now stays on until the screen turns off. Switching apps no longer restores and re-applies it (the strict list used to restart the target app, which signed banking apps out). Accessibility-based features pause meanwhile.
 - **`v3.10.0`**: Added Korean, Spanish, Brazilian Portuguese, German and French (9 UI languages in total), and moved all hardcoded UI text into translatable resources.
 - **`v3.9.8`**: Edge-to-edge applied to every screen, including the transparent helper screens, and unused ProGuard rules removed. No feature changes.
