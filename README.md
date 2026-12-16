@@ -46,7 +46,7 @@
    - **捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**（`v3.8.0` 起本 App 不再內建翻譯，APK 由約 21 MB 縮為約 4 MB）。Play 版已購買或試用中，即可使用下列輔助，不需另外付費。
    - **免詢問螢幕錄製**：透過 Shizuku 讓 Play 版啟動翻譯時不再每次跳出螢幕錄製授權。
    - **極速畫圈連動圓鈕**：使用 Tab 6 極速畫圈時浮出圓鈕並跟著畫圈搜尋操作列移動，短按即叫出 Play 版開始翻譯，長按可拖曳調整位置。
-   - **取得 Play 版（目前為封閉測試，預計 2026-12-07 申請正式上架；上架前請依下列三步驟申請試用）**：① 加入測試群組 https://groups.google.com/g/clearscroll-translate-testers ② 加入測試計畫 https://play.google.com/apps/testing/com.clearscroll.translate ③ 到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.clearscroll.translate
+   - **取得 Play 版（已正式上架 Google Play）**：直接到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.clearscroll.translate
    - **先前購買含 Tab 5 方案（例如頂級 Premium）的用戶**：請由 App 內 Tab 5「與我聯絡」來信並附上購買 Email，確認後提供 Play 版兌換序號；Tab 1–4 權益不變。Tab 5 單獨購買方案已取消。
 
 6. **Tab 6 — 免費工具箱（永久免費・專為 Vivo / iQOO 陸版 ROM 設計）＋ 推薦友情連結**
@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.3`**：App 更新可用 Shizuku 靜默安裝：偵測到新版並下載後，Shizuku 可用時不再跳系統安裝畫面，直接安裝並自動重新開啟（只接受同套件名稱且版本較新的 APK，簽章不同系統會拒絕；Shizuku 沒啟動或安裝失敗時仍改開系統安裝畫面）。⚙ 設定視窗新增開關「用 Shizuku 靜默安裝更新」，預設開啟。Tab 5 的「穿透譯 ClearScroll」已正式上架 Google Play，移除封閉測試的加入群組與測試計畫步驟，只留 Play 商店連結。
 - **`v3.10.2`**：「環境隱身」勾選 App 隱藏期間，若別的 App（自動化工具、桌面等）把自己的無障礙服務重新開啟，會再暫停一次，避免銀行類 App 看到。新增選用開關「隱藏後重啟該 App 時順便清除快取」（只清快取，不登出、不刪資料，預設關閉；需要 Shizuku）與「立即清除勾選 App 的快取」按鈕。紀錄文字不再誤寫「無線=0」（無線偵錯本來就刻意保留，避免 Shizuku 被中斷）。
 - **`v3.10.1`**：「環境隱身」勾選 App 的隱藏改為維持到關閉螢幕才恢復。切換 App 或回桌面不再恢復又重新套用（嚴格清單原本會因此重啟目標 App，銀行類 App 要求重新登入）。期間依賴無障礙的功能暫停。
 - **`v3.10.0`**：介面語言新增韓文、西班牙文、葡萄牙文（巴西）、德文、法文（連同原有的繁中、簡中、英、日共 9 種）；原本寫死在程式裡的文字全部改為可翻譯。
@@ -278,7 +279,7 @@
    - **Scroll translation is now provided by the Google Play app ClearScroll Translate** (from `v3.8.0` this app no longer bundles a translator; the APK shrank from about 21 MB to about 4 MB). The helpers below work whenever the Play app is purchased or in its free trial, at no extra cost.
    - **Skip the screen capture prompt**: uses Shizuku so Android no longer asks for screen capture permission each time the Play app starts translating.
    - **Fast Circle handoff button**: a round button appears during Tab 6 Fast Circle and follows the Circle to Search bar; tap to start translating in the Play app, long-press and drag to move it.
-   - **Get the Play app (closed testing for now; the production release will be requested on 2026-12-07 — until then follow these three steps to join the test)**: (1) join the tester group https://groups.google.com/g/clearscroll-translate-testers (2) join the test https://play.google.com/apps/testing/com.clearscroll.translate (3) install from Google Play https://play.google.com/store/apps/details?id=com.clearscroll.translate
+   - **Get the Play app (now live on Google Play)**: install it from the store https://play.google.com/store/apps/details?id=com.clearscroll.translate
    - **If your earlier plan included Tab 5 (for example Premium)**: use Contact me in Tab 5 and include your purchase email; you will receive a Play redeem code once confirmed. Tabs 1–4 entitlement is unchanged. The Tab 5 standalone plan has been removed.
 
 6. **Tab 6 — Free Tools (`Permanently Free・Tailored for Vivo / iQOO CN ROM`) & Recommended Links**
@@ -306,6 +307,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.3`**: App updates can now be installed silently through Shizuku: once a new version is downloaded and Shizuku is available, the system installer is skipped and the app installs itself and reopens (only an APK of the same package with a higher version is accepted, and the system rejects a different signature; if Shizuku is not running or the install fails, the system installer opens as before). New switch in the settings dialog, on by default. In Tab 5, ClearScroll Translate is now live on Google Play, so the closed-testing steps (tester group, test enrollment) are gone and only the Play Store link remains.
 - **`v3.10.2`**: While stealth is held for a checked app, an accessibility service that another app (an automation tool, the launcher) turns back on is now paused again so banking apps cannot see it. Added an optional switch to clear the app's cache when it is relaunched (cache only: no sign-out, no data loss, off by default, needs Shizuku) and a button to clear the checked apps' caches right now. The log no longer claims "wireless=0" (wireless debugging is deliberately left on so Shizuku is not cut off).
 - **`v3.10.1`**: Stealth for checked apps now stays on until the screen turns off. Switching apps no longer restores and re-applies it (the strict list used to restart the target app, which signed banking apps out). Accessibility-based features pause meanwhile.
 - **`v3.10.0`**: Added Korean, Spanish, Brazilian Portuguese, German and French (9 UI languages in total), and moved all hardcoded UI text into translatable resources.
