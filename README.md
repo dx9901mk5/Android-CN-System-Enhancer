@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.5`**：支援 Android 17（目標版本 SDK 37）。Android 17 可能忽略背景調整音量，語音攔截後的「還原媒體音量」沒生效時改由 Shizuku 設定。建置工具更新，安裝檔變小，並移除殘留的舊捲動輔助元件。
 - **`v3.10.4`**：六個分頁最下方新增「回報問題」卡片，按下後收集本 App 的 log 並開啟 Gmail 寄給開發者（按「傳送」才會寄出）。只用於抓 bug，不涉及隱私：信箱、兌換碼與檔名會先遮蔽，不含訊息、聯絡人、照片、位置或帳號。閃退堆疊會保留在手機內，下次回報一併附上。
 - **`v3.10.3`**：App 更新可用 Shizuku 靜默安裝：偵測到新版並下載後，Shizuku 可用時不再跳系統安裝畫面，直接安裝並自動重新開啟（只接受同套件名稱且版本較新的 APK，簽章不同系統會拒絕；Shizuku 沒啟動或安裝失敗時仍改開系統安裝畫面）。⚙ 設定視窗新增開關「用 Shizuku 靜默安裝更新」，預設開啟。Tab 5 的「穿透譯 ClearScroll」已正式上架 Google Play，移除封閉測試的加入群組與測試計畫步驟，只留 Play 商店連結。
 - **`v3.10.2`**：「環境隱身」勾選 App 隱藏期間，若別的 App（自動化工具、桌面等）把自己的無障礙服務重新開啟，會再暫停一次，避免銀行類 App 看到。新增選用開關「隱藏後重啟該 App 時順便清除快取」（只清快取，不登出、不刪資料，預設關閉；需要 Shizuku）與「立即清除勾選 App 的快取」按鈕。紀錄文字不再誤寫「無線=0」（無線偵錯本來就刻意保留，避免 Shizuku 被中斷）。
@@ -308,6 +309,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.5`**: Android 17 support (targets SDK 37). Android 17 can ignore background volume changes, so when restoring media volume after a voice intercept has no effect it is now set through Shizuku. Updated build tools give a smaller APK, and a leftover stub was removed.
 - **`v3.10.4`**: Every tab now ends with a "Report a bug" card that collects this app's log and opens Gmail to the developer (nothing is sent until you tap Send). For bug fixing only, no private content: e-mail addresses, codes and file names are masked; no messages, contacts, photos, location or accounts. Crash stack traces are kept on the phone and attached to the next report.
 - **`v3.10.3`**: App updates can now be installed silently through Shizuku: once a new version is downloaded and Shizuku is available, the system installer is skipped and the app installs itself and reopens (only an APK of the same package with a higher version is accepted, and the system rejects a different signature; if Shizuku is not running or the install fails, the system installer opens as before). New switch in the settings dialog, on by default. In Tab 5, ClearScroll Translate is now live on Google Play, so the closed-testing steps (tester group, test enrollment) are gone and only the Play Store link remains.
 - **`v3.10.2`**: While stealth is held for a checked app, an accessibility service that another app (an automation tool, the launcher) turns back on is now paused again so banking apps cannot see it. Added an optional switch to clear the app's cache when it is relaunched (cache only: no sign-out, no data loss, off by default, needs Shizuku) and a button to clear the checked apps' caches right now. The log no longer claims "wireless=0" (wireless debugging is deliberately left on so Shizuku is not cut off).
