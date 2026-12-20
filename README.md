@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.8`**：Tab 2 新增兩個桌面捷徑：「G 相簿斷網」與「立即恢復 G 相簿連線」，點一下就執行、不用開 App。手動斷網會維持到你按恢復或重開機。
 - **`v3.10.7`**：修正畫面卡住、被系統關閉的問題（「免詢問螢幕錄製」在部分手機上會讓 App 沒有回應）。建議使用 3.10.5／3.10.6 的使用者更新。
 - **`v3.10.6`**：修正 App 內靜默更新一直失敗、退回系統安裝畫面的問題（系統讀不到原本的 APK 位置）。從 3.10.6 更新到之後的版本才會生效。
 - **`v3.10.5`**：支援 Android 17（目標版本 SDK 37）。Android 17 可能忽略背景調整音量，語音攔截後的「還原媒體音量」沒生效時改由 Shizuku 設定。建置工具更新，安裝檔變小，並移除殘留的舊捲動輔助元件。
@@ -311,6 +312,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.8`**: Tab 2 can add two home screen shortcuts: cut the Google Photos network, and restore it. One tap, without opening the app. A manual cut stays until you restore it or reboot.
 - **`v3.10.7`**: Fixed the app freezing and being closed by the system (the "skip screen capture prompt" helper could hang the app on some phones). Recommended for anyone on 3.10.5/3.10.6.
 - **`v3.10.6`**: Fixed silent in-app updates always failing and falling back to the system installer (the system could not read the staged APK). Takes effect when updating from 3.10.6 to later versions.
 - **`v3.10.5`**: Android 17 support (targets SDK 37). Android 17 can ignore background volume changes, so when restoring media volume after a voice intercept has no effect it is now set through Shizuku. Updated build tools give a smaller APK, and a leftover stub was removed.
