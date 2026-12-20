@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.9`**：修正更新安裝完成後可能立刻閃退一次的問題；讀取前景 App 改在背景執行，減少卡住。
 - **`v3.10.8`**：Tab 2 新增兩個桌面捷徑：「G 相簿斷網」與「立即恢復 G 相簿連線」，點一下就執行、不用開 App。手動斷網會維持到你按恢復或重開機。
 - **`v3.10.7`**：修正畫面卡住、被系統關閉的問題（「免詢問螢幕錄製」在部分手機上會讓 App 沒有回應）。建議使用 3.10.5／3.10.6 的使用者更新。
 - **`v3.10.6`**：修正 App 內靜默更新一直失敗、退回系統安裝畫面的問題（系統讀不到原本的 APK 位置）。從 3.10.6 更新到之後的版本才會生效。
@@ -312,6 +313,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.9`**: Fixed a crash that could happen right after an update was installed; the foreground app check now runs off the main thread.
 - **`v3.10.8`**: Tab 2 can add two home screen shortcuts: cut the Google Photos network, and restore it. One tap, without opening the app. A manual cut stays until you restore it or reboot.
 - **`v3.10.7`**: Fixed the app freezing and being closed by the system (the "skip screen capture prompt" helper could hang the app on some phones). Recommended for anyone on 3.10.5/3.10.6.
 - **`v3.10.6`**: Fixed silent in-app updates always failing and falling back to the system installer (the system could not read the staged APK). Takes effect when updating from 3.10.6 to later versions.
