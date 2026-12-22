@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.12`**：加強 Tab 4 嚴格清單：連無線偵錯一起關閉，使用期間偵錯又被打開會再次關閉並留下紀錄。期間 Shizuku 可能斷線，還原後若沒恢復請重新啟動 Shizuku。
 - **`v3.10.11`**：「CallMusicGuard 來電暫停音樂」已正式上架 Google Play，Tab 1 改為直接前往商店安裝。
 - **`v3.10.10`**：修正環境隱身在螢幕關閉又解鎖後，還在同一個已隱藏的 App（例如銀行 App）可能沒自動補回隱藏的問題；解鎖後會立即查一次目前在用的 App，是的話馬上重新隱藏。
 - **`v3.10.9`**：修正更新安裝完成後可能立刻閃退一次的問題；讀取前景 App 改在背景執行，減少卡住。
@@ -315,6 +316,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.12`**: Stronger Tab 4 strict list: wireless debugging is turned off too, and debugging that comes back on during use is turned off again and logged. Shizuku may disconnect meanwhile; start it again if it does not come back after restore.
 - **`v3.10.11`**: CallMusicGuard is now live on Google Play; Tab 1 links straight to the store.
 - **`v3.10.10`**: Fixed Environment Stealth sometimes not re-hiding ADB/developer options after the screen turns off and back on while still in the same hidden app (e.g. a banking app); on unlock it now immediately rechecks the current foreground app and re-hides right away if needed.
 - **`v3.10.9`**: Fixed a crash that could happen right after an update was installed; the foreground app check now runs off the main thread.
