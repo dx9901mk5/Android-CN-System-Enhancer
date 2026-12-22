@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.13`**：環境隱身相容官方 Shizuku 與有「看門狗」的 thedjchi 改版（Tab 4 設定權杖後可自動停止與啟動）；裝有 CallVault 等通話錄音 App 時，通話中不隱藏、來電時提早還原。
 - **`v3.10.12`**：加強 Tab 4 嚴格清單：連無線偵錯一起關閉，使用期間偵錯又被打開會再次關閉並留下紀錄。期間 Shizuku 可能斷線，還原後若沒恢復請重新啟動 Shizuku。
 - **`v3.10.11`**：「CallMusicGuard 來電暫停音樂」已正式上架 Google Play，Tab 1 改為直接前往商店安裝。
 - **`v3.10.10`**：修正環境隱身在螢幕關閉又解鎖後，還在同一個已隱藏的 App（例如銀行 App）可能沒自動補回隱藏的問題；解鎖後會立即查一次目前在用的 App，是的話馬上重新隱藏。
@@ -316,6 +317,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.13`**: Environment Stealth works with both the official Shizuku and the thedjchi version with a Watchdog (set its token on Tab 4 for automatic stop and start). With a call recorder such as CallVault installed, nothing is hidden during a call and an incoming call restores debugging early.
 - **`v3.10.12`**: Stronger Tab 4 strict list: wireless debugging is turned off too, and debugging that comes back on during use is turned off again and logged. Shizuku may disconnect meanwhile; start it again if it does not come back after restore.
 - **`v3.10.11`**: CallMusicGuard is now live on Google Play; Tab 1 links straight to the store.
 - **`v3.10.10`**: Fixed Environment Stealth sometimes not re-hiding ADB/developer options after the screen turns off and back on while still in the same hidden app (e.g. a banking app); on unlock it now immediately rechecks the current foreground app and re-hides right away if needed.
