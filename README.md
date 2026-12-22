@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.15`**：無障礙被系統（例如小米）關閉、或顯示開啟但沒在執行時會自動恢復；自己在系統設定關閉的不會打開，可在 ⚙ 設定關掉此功能。
 - **`v3.10.14`**：環境隱身等待 Shizuku 回應時加上時間上限，避免一直卡住；使用改版 Shizuku 時會記錄每個隱藏步驟的結果。
 - **`v3.10.13`**：環境隱身相容官方 Shizuku 與有「看門狗」的 thedjchi 改版（Tab 4 設定權杖後可自動停止與啟動）；裝有 CallVault 等通話錄音 App 時，通話中不隱藏、來電時提早還原。
 - **`v3.10.12`**：加強 Tab 4 嚴格清單：連無線偵錯一起關閉，使用期間偵錯又被打開會再次關閉並留下紀錄。期間 Shizuku 可能斷線，還原後若沒恢復請重新啟動 Shizuku。
@@ -318,6 +319,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.15`**: Accessibility is restored automatically when the system (for example Xiaomi) turns it off or shows it as on while it is not running. If you turn it off yourself it stays off; the feature can be disabled in settings.
 - **`v3.10.14`**: Environment Stealth now has a time limit when waiting for Shizuku, so it no longer gets stuck; with a modified Shizuku the log records the result of each hiding step.
 - **`v3.10.13`**: Environment Stealth works with both the official Shizuku and the thedjchi version with a Watchdog (set its token on Tab 4 for automatic stop and start). With a call recorder such as CallVault installed, nothing is hidden during a call and an incoming call restores debugging early.
 - **`v3.10.12`**: Stronger Tab 4 strict list: wireless debugging is turned off too, and debugging that comes back on during use is turned off again and logged. Shizuku may disconnect meanwhile; start it again if it does not come back after restore.
