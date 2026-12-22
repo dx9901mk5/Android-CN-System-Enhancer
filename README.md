@@ -27,7 +27,7 @@
    - **來電自動暫停音樂改由 Google Play 版《CallMusicGuard》負責**（`v3.9.0` 起本 App 不再自己偵測來電）。本頁用 Shizuku 補上 Play 版自己做不到的事，免費提供，與方案無關。
    - **一鍵替 Play 版授權**：透過 Shizuku 替 Play 版開啟通知存取並加入省電白名單，避免在背景被系統停掉；頁面會顯示目前的授權狀態。
    - **強制恢復播放**：通話結束後 Play 版叫不醒播放器時，可請本 App 透過 Shizuku 送出播放指令（需 Play 版支援此連動的版本，之後的 Play 版更新提供）。
-   - **取得 Play 版（目前為封閉測試，請依下列三步驟申請試用）**：① 加入測試群組 https://groups.google.com/g/callmusicguard-testers ② 加入測試計畫 https://play.google.com/apps/testing/com.dx9901mk5.callmusicguard ③ 到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
+   - **取得 Play 版（已正式上架 Google Play）**：直接到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
    - **先前為了 Tab 1 來電音樂購買方案的用戶**：請由 App 內 Tab 1「寄信給我索取 Play 版序號」來信並附上購買 Email，確認後免費贈送 Play 版兌換序號。
 
 2. **Tab 2 — 相簿守護（PhotoSyncGuard）**
@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.11`**：「CallMusicGuard 來電暫停音樂」已正式上架 Google Play，Tab 1 改為直接前往商店安裝。
 - **`v3.10.10`**：修正環境隱身在螢幕關閉又解鎖後，還在同一個已隱藏的 App（例如銀行 App）可能沒自動補回隱藏的問題；解鎖後會立即查一次目前在用的 App，是的話馬上重新隱藏。
 - **`v3.10.9`**：修正更新安裝完成後可能立刻閃退一次的問題；讀取前景 App 改在背景執行，減少卡住。
 - **`v3.10.8`**：Tab 2 新增兩個桌面捷徑：「G 相簿斷網」與「立即恢復 G 相簿連線」，點一下就執行、不用開 App。手動斷網會維持到你按恢復或重開機。
@@ -268,7 +269,7 @@
    - **Pausing music during calls is now handled by the Google Play app CallMusicGuard** (from `v3.9.0` this app no longer detects calls itself). This page uses Shizuku to add what the Play app cannot do on its own. It is free and does not depend on your plan.
    - **Grant permissions to the Play app**: uses Shizuku to turn on notification access for the Play app and add it to the battery optimization whitelist; the page shows the current state.
    - **Force resume playback**: when the Play app cannot wake the music player after a call, it can ask this app to send a play command through Shizuku (needs a Play app version that supports the link, coming in a later Play update).
-   - **Get the Play app (closed testing for now)**: 1) join the tester group https://groups.google.com/g/callmusicguard-testers 2) join the test https://play.google.com/apps/testing/com.dx9901mk5.callmusicguard 3) install from Google Play https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
+   - **Get the Play app (now live on Google Play)**: install from the store at https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
    - **If you bought a plan here for Tab 1 call music**: use the email button on Tab 1 and include your purchase email; once confirmed you will receive a Play redeem code for free.
 
 2. **Tab 2 — Photo Sync Guard (`PhotoSyncGuard`)**
@@ -314,6 +315,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.11`**: CallMusicGuard is now live on Google Play; Tab 1 links straight to the store.
 - **`v3.10.10`**: Fixed Environment Stealth sometimes not re-hiding ADB/developer options after the screen turns off and back on while still in the same hidden app (e.g. a banking app); on unlock it now immediately rechecks the current foreground app and re-hides right away if needed.
 - **`v3.10.9`**: Fixed a crash that could happen right after an update was installed; the foreground app check now runs off the main thread.
 - **`v3.10.8`**: Tab 2 can add two home screen shortcuts: cut the Google Photos network, and restore it. One tap, without opening the app. A manual cut stays until you restore it or reboot.
