@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.18`**：「停用陸版系統 App」清單改成勾選框，預設都不勾，勾選才停用、取消勾選就恢復。
 - **`v3.10.17`**：Tab 6 可停用陸版系統 App（陸廠輸入法、瀏覽器，展開後有語音助理、手機管家等，隨時可恢復，停用前請先看風險警告）；更新後開啟 App 會顯示更新內容，⚙ 設定可看最近 10 版紀錄。
 - **`v3.10.16`**：隱藏清單不再重複；聊天 App（例如 LINE）放進嚴格清單時會提醒 Shizuku 可能斷線；其他 App 一直打開無障礙時放慢重試並記錄名稱。
 - **`v3.10.15`**：無障礙被系統（例如小米）關閉、或顯示開啟但沒在執行時會自動恢復；自己在系統設定關閉的不會打開，可在 ⚙ 設定關掉此功能。
@@ -321,6 +322,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.18`**: The list for disabling system apps now uses checkboxes: nothing is ticked by default, tick to disable and untick to restore.
 - **`v3.10.17`**: Tab 6 can disable China-ROM system apps (vendor keyboards and browsers; expand for voice assistants, phone managers and more; restorable at any time, read the risk warning first). After an update the app shows what changed, and the settings dialog lists the last 10 versions.
 - **`v3.10.16`**: Apps are no longer on both hiding lists; adding a chat app such as LINE to the strict list warns that Shizuku may disconnect; when another app keeps turning accessibility back on, retries slow down and the log names it.
 - **`v3.10.15`**: Accessibility is restored automatically when the system (for example Xiaomi) turns it off or shows it as on while it is not running. If you turn it off yourself it stays off; the feature can be disabled in settings.
