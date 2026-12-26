@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.20`**：修正相簿守護在 Android 13 與部分 Android 14 手機上無法暫停或恢復 Google 相簿網路。
 - **`v3.10.19`**：開機後預設助理仍是 Google 卻叫不出 Gemini 時，會自動切離再切回你選的 AI（語音攔截開啟才執行，Tab 3 看得到結果，失敗會通知）；原廠瀏覽器不能停用時改為封鎖開啟。
 - **`v3.10.18`**：「停用陸版系統 App」清單改成勾選框，預設都不勾，勾選才停用、取消勾選就恢復。
 - **`v3.10.17`**：Tab 6 可停用陸版系統 App（陸廠輸入法、瀏覽器，展開後有語音助理、手機管家等，隨時可恢復，停用前請先看風險警告）；更新後開啟 App 會顯示更新內容，⚙ 設定可看最近 10 版紀錄。
@@ -323,6 +324,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.20`**: Fixed Photo Guard not being able to pause or restore the Google Photos network on Android 13 and some Android 14 phones.
 - **`v3.10.19`**: When Gemini does not open after a restart although Google is the default assistant, the default is switched away and back automatically (only with Voice Intercept on; the result is shown on Tab 3 and failures are notified). A vendor browser that cannot be disabled is blocked from opening instead.
 - **`v3.10.18`**: The list for disabling system apps now uses checkboxes: nothing is ticked by default, tick to disable and untick to restore.
 - **`v3.10.17`**: Tab 6 can disable China-ROM system apps (vendor keyboards and browsers; expand for voice assistants, phone managers and more; restorable at any time, read the risk warning first). After an update the app shows what changed, and the settings dialog lists the last 10 versions.
