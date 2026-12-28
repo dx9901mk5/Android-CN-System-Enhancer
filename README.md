@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.22`**：優化。
 - **`v3.10.21`**：Tab 5 新增「DX-Car 免詢問分享螢幕」開關，DX-Car Launcher 用 Wi-Fi 傳音樂時自動確認系統詢問（預設關閉）。
 - **`v3.10.20`**：修正相簿守護在 Android 13 與部分 Android 14 手機上無法暫停或恢復 Google 相簿網路。
 - **`v3.10.19`**：開機後預設助理仍是 Google 卻叫不出 Gemini 時，會自動切離再切回你選的 AI（語音攔截開啟才執行，Tab 3 看得到結果，失敗會通知）；原廠瀏覽器不能停用時改為封鎖開啟。
@@ -325,6 +326,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.22`**: Improvements.
 - **`v3.10.21`**: New Tab 5 switch that confirms the screen sharing prompt when DX-Car Launcher sends music over Wi-Fi (off by default).
 - **`v3.10.20`**: Fixed Photo Guard not being able to pause or restore the Google Photos network on Android 13 and some Android 14 phones.
 - **`v3.10.19`**: When Gemini does not open after a restart although Google is the default assistant, the default is switched away and back automatically (only with Voice Intercept on; the result is shown on Tab 3 and failures are notified). A vendor browser that cannot be disabled is blocked from opening instead.
