@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.23`**：各頁說明縮短，詳細內容移到右上角「教學」（文字可放大縮小）；Tab 6 改為點標題展開；環境隱身新增「暫時關閉浮動視窗」與下拉快捷鍵「一鍵隱身」，關閉螢幕全部開回。
 - **`v3.10.22`**：優化。
 - **`v3.10.21`**：Tab 5 新增「DX-Car 免詢問分享螢幕」開關，DX-Car Launcher 用 Wi-Fi 傳音樂時自動確認系統詢問（預設關閉）。
 - **`v3.10.20`**：修正相簿守護在 Android 13 與部分 Android 14 手機上無法暫停或恢復 Google 相簿網路。
@@ -326,6 +327,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.23`**: Shorter pages with details moved to a zoomable Guide; Tab 6 tools expand on tap; new “Pause floating windows” switch and “Stealth now” Quick Settings tile in Env Stealth, all restored when the screen turns off.
 - **`v3.10.22`**: Improvements.
 - **`v3.10.21`**: New Tab 5 switch that confirms the screen sharing prompt when DX-Car Launcher sends music over Wi-Fi (off by default).
 - **`v3.10.20`**: Fixed Photo Guard not being able to pause or restore the Google Photos network on Android 13 and some Android 14 phones.
