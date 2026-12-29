@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.10.24`**：Tab 1、Tab 5 偵測到 Play 版 App 已安裝時隱藏商店連結、直接開啟；移除「DX-Car 免詢問分享螢幕」功能。
 - **`v3.10.23`**：各頁說明縮短，詳細內容移到右上角「教學」（文字可放大縮小）；Tab 6 改為點標題展開；環境隱身新增「暫時關閉浮動視窗」與下拉快捷鍵「一鍵隱身」，關閉螢幕全部開回。
 - **`v3.10.22`**：優化。
 - **`v3.10.21`**：Tab 5 新增「DX-Car 免詢問分享螢幕」開關，DX-Car Launcher 用 Wi-Fi 傳音樂時自動確認系統詢問（預設關閉）。
@@ -327,6 +328,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.10.24`**: Tabs 1 and 5 hide the store link and open the Play app directly when it is installed; removed the DX-Car screen sharing prompt helper.
 - **`v3.10.23`**: Shorter pages with details moved to a zoomable Guide; Tab 6 tools expand on tap; new “Pause floating windows” switch and “Stealth now” Quick Settings tile in Env Stealth, all restored when the screen turns off.
 - **`v3.10.22`**: Improvements.
 - **`v3.10.21`**: New Tab 5 switch that confirms the screen sharing prompt when DX-Car Launcher sends music over Wi-Fi (off by default).
