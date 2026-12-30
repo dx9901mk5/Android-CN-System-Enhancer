@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.12.0`**：Tab 6「極速畫圈」新增「長按底部首頁位置開啟畫圈」，手勢橫條隱藏時也能用；長按時間可選 0.35、0.5、0.8 秒。預設關閉，需要 Shizuku 與 Google 數位助理。陸版的「導航列喚醒」叫出的原廠助理會改成開啟畫圈（需開啟 Tab 3 語音攔截）。
 - **`v3.11.3`**：優化。
 - **`v3.11.2`**：優化。
 - **`v3.11.1`**：陸版 vivo 開啟自動錄音時，提示先開啟內建錄音機的「App 通話錄音」，並可直接打開錄音機設定。
@@ -332,6 +333,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.12.0`**: Tab 6 can open Google Circle to Search when you hold the very bottom center of the screen, even with the gesture bar hidden (hold time 0.35, 0.5 or 0.8 s). Off by default; needs Shizuku and Google as the digital assistant. An assistant opened by the phone’s own navigation bar wake-up is replaced with Circle to Search (needs Tab 3 voice intercept).
 - **`v3.11.3`**: Improvements.
 - **`v3.11.2`**: Improvements.
 - **`v3.11.1`**: On vivo phones sold in China, automatic recording now explains the required setting in vivo’s Recorder app and can open it.
