@@ -29,6 +29,7 @@
    - **強制恢復播放**：通話結束後 Play 版叫不醒播放器時，可請本 App 透過 Shizuku 送出播放指令（需 Play 版支援此連動的版本，之後的 Play 版更新提供）。
    - **取得 Play 版（已正式上架 Google Play）**：直接到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
    - **先前為了 Tab 1 來電音樂購買方案的用戶**：請由 App 內 Tab 1「寄信給我索取 Play 版序號」來信並附上購買 Email，確認後免費贈送 Play 版兌換序號。
+   - **LINE 通話錄音（測試中，預設關閉）**：需要 Shizuku 與 Android 14 以上，不限廠牌，小米、OPPO 等也可以使用；各機型結果可能不同，請先試錄一通。**vivo 陸版一定要先設定：內建「錄音機」App →「設定」→ 開啟「應用程式通話錄音」和「自動啟用錄音」**，否則錄不到對方。錄音前請先取得對方同意。
 
 2. **Tab 2 — 相簿守護（PhotoSyncGuard）**
    - 開啟相機拍照或錄影期間，自動暫時限制 Google 相簿背景網路連線（支援 30–180 秒延遲恢復），避免相簿搶傳或傳送未算圖完成的照片。
@@ -79,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.12.4`**：修正 LINE 通話錄音掛斷後可能沒有停止、沒有存檔；寫明錄音檔位置（Recordings/LINE Calls）、小米與 OPPO 等也可使用，以及 vivo 內建錄音機的設定步驟。
 - **`v3.12.3`**：修正部分 vivo 手機開啟 LINE 通話「自動啟動錄音」後顯示「無法啟動錄音」；啟動失敗時狀態會附上出錯位置。
 - **`v3.12.2`**：Tab 3「長按底部首頁位置」附上借鑒來源：hanhuifate 的 [PowerFix](https://github.com/hanhuifate/PowerFix)（只借鑒做法，程式為自行撰寫）。
 - **`v3.12.1`**：「長按底部首頁位置」可選擇開啟 Google 畫圈搜尋或 Gemini；「極速畫圈」卡片移到 Tab 3「語音攔截」最下方，仍然免費、不佔方案額度；開啟時會提醒檢查系統的「長按導航列喚醒」。
@@ -292,6 +294,7 @@
    - **Force resume playback**: when the Play app cannot wake the music player after a call, it can ask this app to send a play command through Shizuku (needs a Play app version that supports the link, coming in a later Play update).
    - **Get the Play app (now live on Google Play)**: install from the store at https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
    - **If you bought a plan here for Tab 1 call music**: use the email button on Tab 1 and include your purchase email; once confirmed you will receive a Play redeem code for free.
+   - **LINE call recording (in testing, off by default)**: needs Shizuku and Android 14 or newer. Not tied to a brand, so Xiaomi, OPPO and others can use it; results can differ by model, so make a test call first. **vivo phones sold in China need this first: built-in Recorder app → Settings → turn on in-app call recording and auto-start recording**, or the other side stays silent. Get consent before recording.
 
 2. **Tab 2 — Photo Sync Guard (`PhotoSyncGuard`)**
    - Temporarily suspends Google Photos network access while the camera is active (configurable 30–180s delay) so raw/unprocessed photos are not uploaded prematurely.
@@ -336,6 +339,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.12.4`**: Fixed LINE call recording that could keep running after hang-up and never finish the file; added where files are saved (Recordings/LINE Calls), a note that Xiaomi, OPPO and others can use it, and the vivo Recorder steps.
 - **`v3.12.3`**: Fixed “Cannot start recording” for LINE call recording on some vivo phones; if it fails, the status now includes where.
 - **`v3.12.2`**: “Hold the home area” in Tab 3 credits its inspiration, [PowerFix](https://github.com/hanhuifate/PowerFix) by hanhuifate (idea only; the code was written independently).
 - **`v3.12.1`**: “Hold the home area” can open Google Circle to Search or Gemini; the Fast Circle card moved to the bottom of Tab 3 (still free, no plan slot); turning it on reminds you to check the system’s long-press navigation bar wake-up.
