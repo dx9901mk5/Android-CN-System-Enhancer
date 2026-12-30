@@ -45,7 +45,7 @@
 5. **Tab 5 — 穿透譯輔助（搭配 Google Play 版「穿透譯 ClearScroll」，免費）**
    - **捲動翻譯改由 Google Play 版《穿透譯 ClearScroll》提供**（`v3.8.0` 起本 App 不再內建翻譯，APK 由約 21 MB 縮為約 4 MB）。Play 版已購買或試用中，即可使用下列輔助，不需另外付費。
    - **免詢問螢幕錄製**：透過 Shizuku 讓 Play 版啟動翻譯時不再每次跳出螢幕錄製授權。
-   - **極速畫圈連動圓鈕**：使用 Tab 6 極速畫圈時浮出圓鈕並跟著畫圈搜尋操作列移動，短按即叫出 Play 版開始翻譯，長按可拖曳調整位置。
+   - **極速畫圈連動圓鈕**：使用 Tab 3 極速畫圈時浮出圓鈕並跟著畫圈搜尋操作列移動，短按即叫出 Play 版開始翻譯，長按可拖曳調整位置。
    - **取得 Play 版（已正式上架 Google Play）**：直接到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.clearscroll.translate
    - **先前購買含 Tab 5 方案（例如頂級 Premium）的用戶**：請由 App 內 Tab 5「與我聯絡」來信並附上購買 Email，確認後提供 Play 版兌換序號；Tab 1–4 權益不變。Tab 5 單獨購買方案已取消。
 
@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.12.1`**：「長按底部首頁位置」可選擇開啟 Google 畫圈搜尋或 Gemini；「極速畫圈」卡片移到 Tab 3「語音攔截」最下方，仍然免費、不佔方案額度；開啟時會提醒檢查系統的「長按導航列喚醒」。
 - **`v3.12.0`**：Tab 6「極速畫圈」新增「長按底部首頁位置開啟畫圈」，手勢橫條隱藏時也能用；長按時間可選 0.35、0.5、0.8 秒。預設關閉，需要 Shizuku 與 Google 數位助理。陸版的「導航列喚醒」叫出的原廠助理會改成開啟畫圈（需開啟 Tab 3 語音攔截）。
 - **`v3.11.3`**：優化。
 - **`v3.11.2`**：優化。
@@ -304,7 +305,7 @@
 5. **Tab 5 — Translate Helper (works with the Google Play app ClearScroll Translate, free)**
    - **Scroll translation is now provided by the Google Play app ClearScroll Translate** (from `v3.8.0` this app no longer bundles a translator; the APK shrank from about 21 MB to about 4 MB). The helpers below work whenever the Play app is purchased or in its free trial, at no extra cost.
    - **Skip the screen capture prompt**: uses Shizuku so Android no longer asks for screen capture permission each time the Play app starts translating.
-   - **Fast Circle handoff button**: a round button appears during Tab 6 Fast Circle and follows the Circle to Search bar; tap to start translating in the Play app, long-press and drag to move it.
+   - **Fast Circle handoff button**: a round button appears during Tab 3 Fast Circle and follows the Circle to Search bar; tap to start translating in the Play app, long-press and drag to move it.
    - **Get the Play app (now live on Google Play)**: install it from the store https://play.google.com/store/apps/details?id=com.clearscroll.translate
    - **If your earlier plan included Tab 5 (for example Premium)**: use Contact me in Tab 5 and include your purchase email; you will receive a Play redeem code once confirmed. Tabs 1–4 entitlement is unchanged. The Tab 5 standalone plan has been removed.
 
@@ -333,6 +334,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.12.1`**: “Hold the home area” can open Google Circle to Search or Gemini; the Fast Circle card moved to the bottom of Tab 3 (still free, no plan slot); turning it on reminds you to check the system’s long-press navigation bar wake-up.
 - **`v3.12.0`**: Tab 6 can open Google Circle to Search when you hold the very bottom center of the screen, even with the gesture bar hidden (hold time 0.35, 0.5 or 0.8 s). Off by default; needs Shizuku and Google as the digital assistant. An assistant opened by the phone’s own navigation bar wake-up is replaced with Circle to Search (needs Tab 3 voice intercept).
 - **`v3.11.3`**: Improvements.
 - **`v3.11.2`**: Improvements.
