@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.12.3`**：修正部分 vivo 手機開啟 LINE 通話「自動啟動錄音」後顯示「無法啟動錄音」；啟動失敗時狀態會附上出錯位置。
 - **`v3.12.2`**：Tab 3「長按底部首頁位置」附上借鑒來源：hanhuifate 的 [PowerFix](https://github.com/hanhuifate/PowerFix)（只借鑒做法，程式為自行撰寫）。
 - **`v3.12.1`**：「長按底部首頁位置」可選擇開啟 Google 畫圈搜尋或 Gemini；「極速畫圈」卡片移到 Tab 3「語音攔截」最下方，仍然免費、不佔方案額度；開啟時會提醒檢查系統的「長按導航列喚醒」。
 - **`v3.12.0`**：Tab 6「極速畫圈」新增「長按底部首頁位置開啟畫圈」，手勢橫條隱藏時也能用；長按時間可選 0.35、0.5、0.8 秒。預設關閉，需要 Shizuku 與 Google 數位助理。陸版的「導航列喚醒」叫出的原廠助理會改成開啟畫圈（需開啟 Tab 3 語音攔截）。
@@ -335,6 +336,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.12.3`**: Fixed “Cannot start recording” for LINE call recording on some vivo phones; if it fails, the status now includes where.
 - **`v3.12.2`**: “Hold the home area” in Tab 3 credits its inspiration, [PowerFix](https://github.com/hanhuifate/PowerFix) by hanhuifate (idea only; the code was written independently).
 - **`v3.12.1`**: “Hold the home area” can open Google Circle to Search or Gemini; the Fast Circle card moved to the bottom of Tab 3 (still free, no plan slot); turning it on reminds you to check the system’s long-press navigation bar wake-up.
 - **`v3.12.0`**: Tab 6 can open Google Circle to Search when you hold the very bottom center of the screen, even with the gesture bar hidden (hold time 0.35, 0.5 or 0.8 s). Off by default; needs Shizuku and Google as the digital assistant. An assistant opened by the phone’s own navigation bar wake-up is replaced with Circle to Search (needs Tab 3 voice intercept).
