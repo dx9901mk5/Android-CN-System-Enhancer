@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.13.2`**：修正 vivo／iQOO 平板長按底部時，Google 畫圈和小V 的圈選畫面疊在一起；回報 bug 的信件內文也附上紀錄重點。
 - **`v3.13.1`**：Tab 1「自動錄音的 App」清單預設收起，只顯示已勾選的 App，點一下再展開。
 - **`v3.13.0`**：通話錄音可勾選多個通訊 App，預設 LINE 和 Google Meet；新增手動錄音懸浮按鈕；可把錄音交給支援版本的 DxVoice 整理。已開啟自動錄音的人，更新後 Google Meet 也會自動錄音，不需要請取消勾選。LINE 和 Google Meet 已在實機測試，其他 App 尚未實測。錄音前請先取得對方同意。
 - **`v3.12.6`**：更正台版 vivo 的 LINE 錄音說明：台版 X300 Ultra 用聽筒實測錄得到對方聲音，可能與台版系統版本有關，其他機型待確認。
@@ -343,6 +344,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.13.2`**: Fixed Google Circle to Search and the vivo assistant's circle screen overlapping when holding the bottom edge on vivo/iQOO tablets; bug report emails also include a log summary in the body.
 - **`v3.13.1`**: The “Apps to record automatically” list on Tab 1 is collapsed by default and shows only the checked apps; tap to expand.
 - **`v3.13.0`**: Call recording can cover several messaging apps, with LINE and Google Meet checked by default; new floating button for manual recording; recordings can be handed to a DxVoice version that supports it. If automatic recording is already on, Google Meet calls are recorded too after this update; uncheck it if not wanted. LINE and Google Meet have been tested on a real phone; other apps have not been tested yet. Get consent before recording.
 - **`v3.12.6`**: Corrected the LINE recording note for Taiwan vivo phones: on a Taiwan X300 Ultra with the earpiece, the other person's voice was recorded. This may depend on the Taiwan system version; other models are not confirmed yet.
