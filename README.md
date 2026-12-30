@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.12.5`**：修正 Tab 1「開啟錄音資料夾」打不開，現在會直接進到 Recordings/LINE Calls。
 - **`v3.12.4`**：修正 LINE 通話錄音掛斷後可能沒有停止、沒有存檔；寫明錄音檔位置（Recordings/LINE Calls）、小米與 OPPO 等也可使用，以及 vivo 內建錄音機的設定步驟。
 - **`v3.12.3`**：修正部分 vivo 手機開啟 LINE 通話「自動啟動錄音」後顯示「無法啟動錄音」；啟動失敗時狀態會附上出錯位置。
 - **`v3.12.2`**：Tab 3「長按底部首頁位置」附上借鑒來源：hanhuifate 的 [PowerFix](https://github.com/hanhuifate/PowerFix)（只借鑒做法，程式為自行撰寫）。
@@ -339,6 +340,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.12.5`**: Fixed “Open the recordings folder” on Tab 1; it now goes straight to Recordings/LINE Calls.
 - **`v3.12.4`**: Fixed LINE call recording that could keep running after hang-up and never finish the file; added where files are saved (Recordings/LINE Calls), a note that Xiaomi, OPPO and others can use it, and the vivo Recorder steps.
 - **`v3.12.3`**: Fixed “Cannot start recording” for LINE call recording on some vivo phones; if it fails, the status now includes where.
 - **`v3.12.2`**: “Hold the home area” in Tab 3 credits its inspiration, [PowerFix](https://github.com/hanhuifate/PowerFix) by hanhuifate (idea only; the code was written independently).
