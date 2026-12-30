@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.11.2`**：優化。
 - **`v3.11.1`**：陸版 vivo 開啟自動錄音時，提示先開啟內建錄音機的「App 通話錄音」，並可直接打開錄音機設定。
 - **`v3.11.0`**：Tab 1 分成「LINE 來電」與「LINE 通話錄音」；新增 LINE 通話自動錄音（測試中，預設關閉，需要 Shizuku 與 Android 14 以上）。錄音前請先取得對方同意。vivo 限制的資料來源：[CallVault](https://github.com/madkongo/CallVault)（GPL-3.0，未使用其程式碼）。
 - **`v3.10.24`**：Tab 1、Tab 5 偵測到 Play 版 App 已安裝時隱藏商店連結、直接開啟；移除「DX-Car 免詢問分享螢幕」功能。
@@ -330,6 +331,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.11.2`**: Improvements.
 - **`v3.11.1`**: On vivo phones sold in China, automatic recording now explains the required setting in vivo’s Recorder app and can open it.
 - **`v3.11.0`**: Tab 1 is split into LINE calls and LINE call recording; new automatic LINE call recording (in testing, off by default, needs Shizuku and Android 14 or newer). Get consent before recording. Source for the vivo limits: [CallVault](https://github.com/madkongo/CallVault) (GPL-3.0; none of its code is used).
 - **`v3.10.24`**: Tabs 1 and 5 hide the store link and open the Play app directly when it is installed; removed the DX-Car screen sharing prompt helper.
