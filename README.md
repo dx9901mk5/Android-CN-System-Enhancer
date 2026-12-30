@@ -29,7 +29,7 @@
    - **強制恢復播放**：通話結束後 Play 版叫不醒播放器時，可請本 App 透過 Shizuku 送出播放指令（需 Play 版支援此連動的版本，之後的 Play 版更新提供）。
    - **取得 Play 版（已正式上架 Google Play）**：直接到 Play 商店安裝 https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
    - **先前為了 Tab 1 來電音樂購買方案的用戶**：請由 App 內 Tab 1「寄信給我索取 Play 版序號」來信並附上購買 Email，確認後免費贈送 Play 版兌換序號。
-   - **通訊 App 通話錄音（測試中，預設關閉）**：可勾選要自動錄音的 App（預設 LINE 和 Google Meet，只列出已安裝的，也可自行加入），另有手動錄音懸浮按鈕；裝有支援版本的 DxVoice 時，可交給它整理成逐字稿、重點和行程。LINE 以外的 App 尚未實測。需要 Shizuku 與 Android 14 以上，不限廠牌，小米、OPPO 等也可以使用；各機型結果可能不同，請先試錄一通。**vivo 陸版一定要先設定：內建「錄音機」App →「設定」→ 開啟「應用程式通話錄音」和「自動啟用錄音」**，否則錄不到對方。台版 vivo X300 Ultra 實測錄得到對方聲音，可能與台版系統版本有關，其他機型待確認。錄音前請先取得對方同意。
+   - **通訊 App 通話錄音（測試中，預設關閉）**：可勾選要自動錄音的 App（預設 LINE 和 Google Meet，只列出已安裝的，也可自行加入），另有手動錄音懸浮按鈕；裝有支援版本的 DxVoice 時，可交給它整理成逐字稿、重點和行程。LINE 和 Google Meet 已在實機測試，其他 App 尚未實測。需要 Shizuku 與 Android 14 以上，不限廠牌，小米、OPPO 等也可以使用；各機型結果可能不同，請先試錄一通。**vivo 陸版一定要先設定：內建「錄音機」App →「設定」→ 開啟「應用程式通話錄音」和「自動啟用錄音」**，否則錄不到對方。台版 vivo X300 Ultra 實測錄得到對方聲音，可能與台版系統版本有關，其他機型待確認。錄音前請先取得對方同意。
 
 2. **Tab 2 — 相簿守護（PhotoSyncGuard）**
    - 開啟相機拍照或錄影期間，自動暫時限制 Google 相簿背景網路連線（支援 30–180 秒延遲恢復），避免相簿搶傳或傳送未算圖完成的照片。
@@ -81,7 +81,7 @@
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
 - **`v3.13.1`**：Tab 1「自動錄音的 App」清單預設收起，只顯示已勾選的 App，點一下再展開。
-- **`v3.13.0`**：通話錄音可勾選多個通訊 App，預設 LINE 和 Google Meet；新增手動錄音懸浮按鈕；可把錄音交給支援版本的 DxVoice 整理。已開啟自動錄音的人，更新後 Google Meet 也會自動錄音，不需要請取消勾選。LINE 以外的 App 尚未實測。錄音前請先取得對方同意。
+- **`v3.13.0`**：通話錄音可勾選多個通訊 App，預設 LINE 和 Google Meet；新增手動錄音懸浮按鈕；可把錄音交給支援版本的 DxVoice 整理。已開啟自動錄音的人，更新後 Google Meet 也會自動錄音，不需要請取消勾選。LINE 和 Google Meet 已在實機測試，其他 App 尚未實測。錄音前請先取得對方同意。
 - **`v3.12.6`**：更正台版 vivo 的 LINE 錄音說明：台版 X300 Ultra 用聽筒實測錄得到對方聲音，可能與台版系統版本有關，其他機型待確認。
 - **`v3.12.5`**：修正 Tab 1「開啟錄音資料夾」打不開，現在會直接進到 Recordings/LINE Calls。
 - **`v3.12.4`**：修正 LINE 通話錄音掛斷後可能沒有停止、沒有存檔；寫明錄音檔位置（Recordings/LINE Calls）、小米與 OPPO 等也可使用，以及 vivo 內建錄音機的設定步驟。
@@ -298,7 +298,7 @@
    - **Force resume playback**: when the Play app cannot wake the music player after a call, it can ask this app to send a play command through Shizuku (needs a Play app version that supports the link, coming in a later Play update).
    - **Get the Play app (now live on Google Play)**: install from the store at https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard
    - **If you bought a plan here for Tab 1 call music**: use the email button on Tab 1 and include your purchase email; once confirmed you will receive a Play redeem code for free.
-   - **Call recording for messaging apps (in testing, off by default)**: choose which apps to record automatically (LINE and Google Meet by default; only installed apps are listed, and you can add others), or use the floating button to record by hand. With a DxVoice version that supports it, recordings can be turned into a transcript, key points and events. Apps other than LINE have not been tested yet. Needs Shizuku and Android 14 or newer. Not tied to a brand, so Xiaomi, OPPO and others can use it; results can differ by model, so make a test call first. **vivo phones sold in China need this first: built-in Recorder app → Settings → turn on in-app call recording and auto-start recording**, or the other side stays silent. On a Taiwan vivo X300 Ultra the other person's voice was recorded; this may depend on the Taiwan system version, and other models are not confirmed yet. Get consent before recording.
+   - **Call recording for messaging apps (in testing, off by default)**: choose which apps to record automatically (LINE and Google Meet by default; only installed apps are listed, and you can add others), or use the floating button to record by hand. With a DxVoice version that supports it, recordings can be turned into a transcript, key points and events. LINE and Google Meet have been tested on a real phone; other apps have not been tested yet. Needs Shizuku and Android 14 or newer. Not tied to a brand, so Xiaomi, OPPO and others can use it; results can differ by model, so make a test call first. **vivo phones sold in China need this first: built-in Recorder app → Settings → turn on in-app call recording and auto-start recording**, or the other side stays silent. On a Taiwan vivo X300 Ultra the other person's voice was recorded; this may depend on the Taiwan system version, and other models are not confirmed yet. Get consent before recording.
 
 2. **Tab 2 — Photo Sync Guard (`PhotoSyncGuard`)**
    - Temporarily suspends Google Photos network access while the camera is active (configurable 30–180s delay) so raw/unprocessed photos are not uploaded prematurely.
@@ -344,7 +344,7 @@
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
 - **`v3.13.1`**: The “Apps to record automatically” list on Tab 1 is collapsed by default and shows only the checked apps; tap to expand.
-- **`v3.13.0`**: Call recording can cover several messaging apps, with LINE and Google Meet checked by default; new floating button for manual recording; recordings can be handed to a DxVoice version that supports it. If automatic recording is already on, Google Meet calls are recorded too after this update; uncheck it if not wanted. Apps other than LINE have not been tested yet. Get consent before recording.
+- **`v3.13.0`**: Call recording can cover several messaging apps, with LINE and Google Meet checked by default; new floating button for manual recording; recordings can be handed to a DxVoice version that supports it. If automatic recording is already on, Google Meet calls are recorded too after this update; uncheck it if not wanted. LINE and Google Meet have been tested on a real phone; other apps have not been tested yet. Get consent before recording.
 - **`v3.12.6`**: Corrected the LINE recording note for Taiwan vivo phones: on a Taiwan X300 Ultra with the earpiece, the other person's voice was recorded. This may depend on the Taiwan system version; other models are not confirmed yet.
 - **`v3.12.5`**: Fixed “Open the recordings folder” on Tab 1; it now goes straight to Recordings/LINE Calls.
 - **`v3.12.4`**: Fixed LINE call recording that could keep running after hang-up and never finish the file; added where files are saved (Recordings/LINE Calls), a note that Xiaomi, OPPO and others can use it, and the vivo Recorder steps.
