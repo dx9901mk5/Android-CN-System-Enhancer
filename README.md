@@ -79,6 +79,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.11.0`**：Tab 1 分成「LINE 來電」與「LINE 通話錄音」；新增 LINE 通話自動錄音（測試中，預設關閉，需要 Shizuku 與 Android 14 以上）。錄音前請先取得對方同意。vivo 限制的資料來源：[CallVault](https://github.com/madkongo/CallVault)（GPL-3.0，未使用其程式碼）。
 - **`v3.10.24`**：Tab 1、Tab 5 偵測到 Play 版 App 已安裝時隱藏商店連結、直接開啟；移除「DX-Car 免詢問分享螢幕」功能。
 - **`v3.10.23`**：各頁說明縮短，詳細內容移到右上角「教學」（文字可放大縮小）；Tab 6 改為點標題展開；環境隱身新增「暫時關閉浮動視窗」與下拉快捷鍵「一鍵隱身」，關閉螢幕全部開回。
 - **`v3.10.22`**：優化。
@@ -328,6 +329,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.11.0`**: Tab 1 is split into LINE calls and LINE call recording; new automatic LINE call recording (in testing, off by default, needs Shizuku and Android 14 or newer). Get consent before recording. Source for the vivo limits: [CallVault](https://github.com/madkongo/CallVault) (GPL-3.0; none of its code is used).
 - **`v3.10.24`**: Tabs 1 and 5 hide the store link and open the Play app directly when it is installed; removed the DX-Car screen sharing prompt helper.
 - **`v3.10.23`**: Shorter pages with details moved to a zoomable Guide; Tab 6 tools expand on tap; new “Pause floating windows” switch and “Stealth now” Quick Settings tile in Env Stealth, all restored when the screen turns off.
 - **`v3.10.22`**: Improvements.
