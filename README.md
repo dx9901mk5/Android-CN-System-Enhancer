@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.15.0`**：通話錄音新增「預設電話」，勾選後一般電話也會錄音，可交給 DxVoice 產生摘要；預設不勾選，部分手機可能不允許，請先試錄。
 - **`v3.14.1`**：修正關閉「環境隱身」後，打開嚴格清單裡的 App 仍會觸發隱藏；現在關掉開關，兩份清單都不會動作。
 - **`v3.14.0`**：新增俄、印地、印尼、越南、泰、義、土耳其、阿拉伯文，共 17 種語言（新語言為機器翻譯）；「App 語言」按鈕直接顯示目前語言，點開才列出全部；阿拉伯文介面由右到左。
 - **`v3.13.2`**：修正 vivo／iQOO 平板長按底部時，Google 畫圈和小V 的圈選畫面疊在一起；回報 bug 的信件內文也附上紀錄重點。
@@ -346,6 +347,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.15.0`**: Call recording can now include the default phone app, so regular phone calls are recorded too and can be summarized in DxVoice. Off by default; some phones may block it, so make a test call first.
 - **`v3.14.1`**: Fixed apps on the strict list still triggering hiding after ADB Stealth was turned off. The switch now controls both lists.
 - **`v3.14.0`**: Added Russian, Hindi, Indonesian, Vietnamese, Thai, Italian, Turkish and Arabic (17 UI languages; the new ones are machine translated). The App language button shows the current language and opens the list when tapped; Arabic runs right to left.
 - **`v3.13.2`**: Fixed Google Circle to Search and the vivo assistant's circle screen overlapping when holding the bottom edge on vivo/iQOO tablets; bug report emails also include a log summary in the body.
