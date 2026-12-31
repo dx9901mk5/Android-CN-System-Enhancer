@@ -19,7 +19,7 @@
 
 ## 繁體中文說明
 
-**Android 補強整合 CN（`Android_Enhancer_CN`）** 是一款專為陸版 Android 手機／平板（OriginOS、ColorOS、HyperOS 等）打造的**六分頁系統補強整合工具**。採用頂部文件資料夾樣式分頁與左右滑動切換，支援**繁體中文、簡體中文、英文、日文**四語系即時切換，並支援 App 內自動檢測更新與進度條直接下載安裝。
+**Android 補強整合 CN（`Android_Enhancer_CN`）** 是一款專為陸版 Android 手機／平板（OriginOS、ColorOS、HyperOS 等）打造的**六分頁系統補強整合工具**。採用頂部文件資料夾樣式分頁與左右滑動切換，支援**繁中、簡中、英、日、韓、德、法、西、葡（巴西）、俄、印地、印尼、越南、泰、義、土耳其、阿拉伯** 17 種語言即時切換，並支援 App 內自動檢測更新與進度條直接下載安裝。
 
 ### ✨ 六大核心功能分頁
 
@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.14.0`**：新增俄、印地、印尼、越南、泰、義、土耳其、阿拉伯文，共 17 種語言（新語言為機器翻譯）；「App 語言」按鈕直接顯示目前語言，點開才列出全部；阿拉伯文介面由右到左。
 - **`v3.13.2`**：修正 vivo／iQOO 平板長按底部時，Google 畫圈和小V 的圈選畫面疊在一起；回報 bug 的信件內文也附上紀錄重點。
 - **`v3.13.1`**：Tab 1「自動錄音的 App」清單預設收起，只顯示已勾選的 App，點一下再展開。
 - **`v3.13.0`**：通話錄音可勾選多個通訊 App，預設 LINE 和 Google Meet；新增手動錄音懸浮按鈕；可把錄音交給支援版本的 DxVoice 整理。已開啟自動錄音的人，更新後 Google Meet 也會自動錄音，不需要請取消勾選。LINE 和 Google Meet 已在實機測試，其他 App 尚未實測。錄音前請先取得對方同意。
@@ -289,7 +290,7 @@
 
 ## English
 
-**Android CN System Enhancer (`Android_Enhancer_CN`)** is a **6-tab Android system enhancement suite** built for Chinese-ROM smartphones and tablets (OriginOS, ColorOS, HyperOS, etc.). It features top document-folder-style tabs with horizontal swipe navigation, 4-language live switching (`zh-TW`, `zh-CN`, `EN`, `JA`), and in-app update downloading with a bottom progress bar.
+**Android CN System Enhancer (`Android_Enhancer_CN`)** is a **6-tab Android system enhancement suite** built for Chinese-ROM smartphones and tablets (OriginOS, ColorOS, HyperOS, etc.). It features top document-folder-style tabs with horizontal swipe navigation, 17-language live switching, and in-app update downloading with a bottom progress bar.
 
 ### ✨ Six Feature Tabs
 
@@ -344,6 +345,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.14.0`**: Added Russian, Hindi, Indonesian, Vietnamese, Thai, Italian, Turkish and Arabic (17 UI languages; the new ones are machine translated). The App language button shows the current language and opens the list when tapped; Arabic runs right to left.
 - **`v3.13.2`**: Fixed Google Circle to Search and the vivo assistant's circle screen overlapping when holding the bottom edge on vivo/iQOO tablets; bug report emails also include a log summary in the body.
 - **`v3.13.1`**: The “Apps to record automatically” list on Tab 1 is collapsed by default and shows only the checked apps; tap to expand.
 - **`v3.13.0`**: Call recording can cover several messaging apps, with LINE and Google Meet checked by default; new floating button for manual recording; recordings can be handed to a DxVoice version that supports it. If automatic recording is already on, Google Meet calls are recorded too after this update; uncheck it if not wanted. LINE and Google Meet have been tested on a real phone; other apps have not been tested yet. Get consent before recording.
