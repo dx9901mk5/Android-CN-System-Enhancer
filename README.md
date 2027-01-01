@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.16.0`**：錄音檔名加上裝置名稱，預設用型號，可在 Tab 1「檔名裝置名稱」自訂。
 - **`v3.15.2`**：修正關閉螢幕後無障礙有時沒有全部自動開回；修正更新到 v3.14.1 後，嚴格清單的無障礙與偵錯隱藏可能停用卻沒有提醒；隱身關著時，打開 App 會詢問是否開啟，開啟清單裡的 App 也會通知一次。
 - **`v3.15.1`**：通話錄音的說明收進「教學」按鈕並改成短條列，字體可放大縮小。
 - **`v3.15.0`**：通話錄音新增「預設電話」，勾選後一般電話也會錄音，可交給 DxVoice 產生摘要；預設不勾選，部分手機可能不允許，請先試錄。
@@ -349,6 +350,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.16.0`**: Recording file names now include the device name. The model is used by default; change it under “Device name in files” on Tab 1.
 - **`v3.15.2`**: Fixed accessibility services sometimes not all coming back after the screen turned off. Fixed hiding for the strict list stopping without notice after updating to v3.14.1. When stealth is off, the app asks whether to turn it on and notifies you once when a listed app is opened.
 - **`v3.15.1`**: Call recording notes moved behind the guide button and shortened; the text size can be changed.
 - **`v3.15.0`**: Call recording can now include the default phone app, so regular phone calls are recorded too and can be summarized in DxVoice. Off by default; some phones may block it, so make a test call first.
