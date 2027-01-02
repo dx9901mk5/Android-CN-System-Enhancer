@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.18.0`**：通話錄音可選擇錄完自動交給 DxVoice 做摘要（預設關閉，需 DxVoice 3.6.1 以上）；每段錄音各有一則通知；修正清除快取會留下卡住的指令，沒有 root 時不再顯示該選項。
 - **`v3.17.0`**：一般電話的錄音交給 DxVoice 時，附上對方號碼、來電或撥出，以及是否為聯絡人或已封鎖。
 - **`v3.16.3`**：環境隱身勾選的 App 自動重開更快，不再等 Shizuku 回報完成。
 - **`v3.16.2`**：修正環境隱身勾選的 App 有時要開到第三次才能正常使用。
@@ -354,6 +355,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.18.0`**: Optional automatic hand-off of call recordings to DxVoice (off by default, needs DxVoice 3.6.1 or newer); one notification per recording; fixed cache clearing leaving stuck commands, and hid the option without root.
 - **`v3.17.0`**: Regular call recordings handed to DxVoice now include the phone number, call direction, and whether it is a contact or blocked.
 - **`v3.16.3`**: Apps on the stealth list reopen sooner, without waiting for Shizuku to report back.
 - **`v3.16.2`**: Fixed apps on the stealth list sometimes only working on the third try.
