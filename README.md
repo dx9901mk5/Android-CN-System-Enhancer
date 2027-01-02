@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.16.3`**：環境隱身勾選的 App 自動重開更快，不再等 Shizuku 回報完成。
 - **`v3.16.2`**：修正環境隱身勾選的 App 有時要開到第三次才能正常使用。
 - **`v3.16.1`**：更新後第一次開啟會自動顯示更新項目，每一版一次；可勾選「以後更新不再顯示」，也可在設定開回；更新項目支援 17 種語言。
 - **`v3.16.0`**：錄音檔名加上裝置名稱，預設用型號，可在 Tab 1「檔名裝置名稱」自訂。
@@ -352,6 +353,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.16.3`**: Apps on the stealth list reopen sooner, without waiting for Shizuku to report back.
 - **`v3.16.2`**: Fixed apps on the stealth list sometimes only working on the third try.
 - **`v3.16.1`**: What's new is shown the first time you open the app after an update, once per version. You can turn it off in the window and back on in Settings. Update notes are available in 17 languages.
 - **`v3.16.0`**: Recording file names now include the device name. The model is used by default; change it under “Device name in files” on Tab 1.
