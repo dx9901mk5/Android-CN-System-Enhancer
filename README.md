@@ -80,6 +80,7 @@
 
 ### 🔄 近期版本更新摘要（`v0.1.0` → `v3.8.0`）
 
+- **`v3.16.2`**：修正環境隱身勾選的 App 有時要開到第三次才能正常使用。
 - **`v3.16.1`**：更新後第一次開啟會自動顯示更新項目，每一版一次；可勾選「以後更新不再顯示」，也可在設定開回；更新項目支援 17 種語言。
 - **`v3.16.0`**：錄音檔名加上裝置名稱，預設用型號，可在 Tab 1「檔名裝置名稱」自訂。
 - **`v3.15.2`**：修正關閉螢幕後無障礙有時沒有全部自動開回；修正更新到 v3.14.1 後，嚴格清單的無障礙與偵錯隱藏可能停用卻沒有提醒；隱身關著時，打開 App 會詢問是否開啟，開啟清單裡的 App 也會通知一次。
@@ -351,6 +352,7 @@
 
 ### 🔄 Recent Changelog Summary (`v0.1.0` → `v3.8.0`)
 
+- **`v3.16.2`**: Fixed apps on the stealth list sometimes only working on the third try.
 - **`v3.16.1`**: What's new is shown the first time you open the app after an update, once per version. You can turn it off in the window and back on in Settings. Update notes are available in 17 languages.
 - **`v3.16.0`**: Recording file names now include the device name. The model is used by default; change it under “Device name in files” on Tab 1.
 - **`v3.15.2`**: Fixed accessibility services sometimes not all coming back after the screen turned off. Fixed hiding for the strict list stopping without notice after updating to v3.14.1. When stealth is off, the app asks whether to turn it on and notifies you once when a listed app is opened.
